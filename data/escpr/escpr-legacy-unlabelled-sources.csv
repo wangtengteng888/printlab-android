@@ -1,0 +1,51 @@
+printlab_model,archive_version,ppd_basename,ppd_sha256,identity_field,normalization_or_alias
+ARTISAN 1430,1.7.17,Epson-Artisan_1430-epson-escpr-en.ppd,8ad291d2000c0a6a968c73a630b2e9dd2d73c0ffd997a66d9dae0f9b0feff2c8,1284DeviceID.MDL,exact-normalized
+ARTISAN 630,1.7.17,Epson-Artisan_630-epson-escpr-en.ppd,520ec6a9a21519e99431dcbaf18c059d6db5b24ee98a3bdb9a9663d1328ff561,1284DeviceID.MDL,exact-normalized
+ARTISAN 730,1.7.17,Epson-Artisan_730-epson-escpr-en.ppd,7e762ded73e77c1eb48a7dc0758b32e59ac53cb7b8ba5f76fa31506e42ba8d05,1284DeviceID.MDL,exact-normalized
+ARTISAN 837,1.7.17,Epson-Artisan_837-epson-escpr-en.ppd,2341307c84e5d453cc0562b4dd19ce1748500efec8a66147605990ba3ff696bb,1284DeviceID.MDL,exact-normalized
+EPSON ME OFFICE 940FW,1.7.17,Epson-ME_OFFICE_940FW-epson-escpr-en.ppd,5c33798e1779ef3134d7a4b03e038a68273ee0534d6d7df9e01c2ef2b7a733b4,ModelName,exact-normalized
+EPSON STYLUS NX530,1.7.17,Epson-Stylus_NX530-epson-escpr-en.ppd,b70d7c73c2bf7a770090f3984ce0356503574854fbad1e2287ef57408d1e4e81,ModelName,exact-normalized
+EPSON STYLUS NX635,1.7.17,Epson-Stylus_NX635-epson-escpr-en.ppd,c0230a260829aca1af54496167cd485a6b70e573ecd5bef4c0bb4f8ce49ae9da,ModelName,exact-normalized
+EPSON STYLUS OFFICE BX535WD,1.7.17,Epson-Stylus_Office_BX535WD-epson-escpr-en.ppd,f6882f71aed910b100e9667074781c067a963eea7274371110b60bf448895bc5,ModelName,exact-normalized
+EPSON STYLUS OFFICE BX630FW,1.7.17,Epson-Stylus_Office_BX630FW-epson-escpr-en.ppd,03b91661d7b6512aa25ca667adfc1a3a91b9ea9e24d86a10274392263921cdf3,ModelName,exact-normalized
+EPSON STYLUS OFFICE BX635FWD,1.7.17,Epson-Stylus_Office_BX635FWD-epson-escpr-en.ppd,ee401d7554020a9beeee792f3b3eaea277daa94f93971ef4e96b8818737320b7,ModelName,exact-normalized
+EPSON STYLUS OFFICE BX935FWD,1.7.17,Epson-Stylus_Office_BX935-epson-escpr-en.ppd,5c63b06a133f2a720e04fbb15a07ab507c5c0535cc048996a347ba1b2e9910af,NEWS:798 and 1284DeviceID.MDL,EPSON STYLUS OFFICE BX935FWD -> STYLUS OFFICE BX935 (vendor short alias)
+EPSON STYLUS PHOTO 1430,1.7.17,Epson-Stylus_Photo_1430-epson-escpr-en.ppd,f0e1bfc9e79531fc9bffd04869378aec9f632bea5aacebf69bfbf9d07014ee7f,1284DeviceID.MDL,exact-normalized
+EPSON STYLUS PHOTO 1500,1.7.17,Epson-Stylus_Photo_1500-epson-escpr-en.ppd,b458fb49588b1163430d71e7ee902975125eb36583c20b5b643ce5567b98d048,1284DeviceID.MDL,exact-normalized
+EPSON STYLUS PHOTO PX730,1.7.17,Epson-Stylus_Photo_PX730-epson-escpr-en.ppd,0266688d09ad9b16974361695226d99a4628930b2442b45a40429ea8f93e6cca,1284DeviceID.MDL,exact-normalized
+EPSON STYLUS PHOTO PX830,1.7.17,Epson-Stylus_Photo_PX830-epson-escpr-en.ppd,1aba3e5b930256ce3040a0680e476b89f494450d31d43212431633f08aa368d3,1284DeviceID.MDL,exact-normalized
+EPSON STYLUS PHOTO TX730,1.7.17,Epson-Stylus_Photo_TX730-epson-escpr-en.ppd,0966a4b795ccf18c4d85595fafad54593a0c64eda058f3b4b4d9239f9128c15c,1284DeviceID.MDL,exact-normalized
+EPSON STYLUS SX535WD,1.7.17,Epson-Stylus_SX535WD-epson-escpr-en.ppd,d24033a050c91ae4c3dbf24f36835e5b4498d54d51ef6759e76d213629e1a933,ModelName,exact-normalized
+WF-7510 SERIES,1.7.17,Epson-WF-7510_Series-epson-escpr-en.ppd,d016add2ce6bb440390e8da32646c51006225e9c3285be1ef2cb6be93f114619,1284DeviceID.MDL,exact-normalized
+WF-7511 SERIES,1.7.17,Epson-WF-7511_Series-epson-escpr-en.ppd,4b27cd029d44214b2a0f8e6896072044fae02c32ed1fd10f7638785adfab77c2,1284DeviceID.MDL,exact-normalized
+WF-7515 SERIES,1.7.17,Epson-WF-7515_Series-epson-escpr-en.ppd,eb14e8e4297d7da0f1191b5920ca915a2c997b2a46d6364dfd959bed6636ca47,1284DeviceID.MDL,exact-normalized
+WF-7520 SERIES,1.7.17,Epson-WF-7520_Series-epson-escpr-en.ppd,5437bd7861d84993e4fc8e6f433f83256289c9b3460dcdfaa86b45f76cbfc4a9,1284DeviceID.MDL,exact-normalized
+WF-7521 SERIES,1.7.17,Epson-WF-7521_Series-epson-escpr-en.ppd,376f5490c081f58f37d3322973315131709a785da71c14ab11a11a079b58b6fb,1284DeviceID.MDL,exact-normalized
+WF-7525 SERIES,1.7.17,Epson-WF-7525_Series-epson-escpr-en.ppd,594b73c91ed147780196953d2b964a8bc6d3cf6a24b4d25137b5c0ec2efed135,1284DeviceID.MDL,exact-normalized
+WORKFORCE 545,1.7.17,Epson-WorkForce_545-epson-escpr-en.ppd,66ab088cadf3ee6a68a62d76ad676f081759320ac8c7aeeb1d6da82c630c17a5,1284DeviceID.MDL,exact-normalized
+WORKFORCE 645,1.7.17,Epson-WorkForce_645-epson-escpr-en.ppd,e877b5fd0eb6a51e58588bbca630b898ff570dad5ce7479fd09e65114d4d9dec,1284DeviceID.MDL,exact-normalized
+WORKFORCE 845,1.7.17,Epson-WorkForce_845-epson-escpr-en.ppd,64f7c2fb44574dca7102b3f620757b8283f77f2002773bdc73b4e0dc30fe536b,1284DeviceID.MDL,exact-normalized
+WP-4010 SERIES,1.7.17,Epson-WP-4010_Series-epson-escpr-en.ppd,3768793c3992d0ba551457440ccb38398485de6cde6c92003d89ec44c476927f,1284DeviceID.MDL,exact-normalized
+WP-4011 SERIES,1.7.17,Epson-WP-4011_Series-epson-escpr-en.ppd,29f4250c562bcbd3edca19cdeb88ed70e638a7d9b70bc99de2c7ffaf337f5bfa,1284DeviceID.MDL,exact-normalized
+WP-4015 SERIES,1.7.17,Epson-WP-4015_Series-epson-escpr-en.ppd,d7865bb375ce6e8fb8d1e9b2b363503e19e0de7001bcd892a146d3ff5675df4a,1284DeviceID.MDL,exact-normalized
+WP-4020 SERIES,1.7.17,Epson-WP-4020_Series-epson-escpr-en.ppd,5d3e370c6c0a30d78289bc307722cb7dc1d120061c4d67f801f229934fbf1864,1284DeviceID.MDL,exact-normalized
+WP-4023 SERIES,1.7.17,Epson-WP-4023_Series-epson-escpr-en.ppd,12752a5ecaab39206f687f81676aed32530bec99714fc19fa36ec0ede2ad5d57,1284DeviceID.MDL,exact-normalized
+WP-4025 SERIES,1.7.17,Epson-WP-4025_Series-epson-escpr-en.ppd,752e3861e92b5e1c20ab86baf4e0dc0eea2640357542910d3e9f95565c94eb82,1284DeviceID.MDL,exact-normalized
+WP-4090 SERIES,1.7.17,Epson-WP-4090_Series-epson-escpr-en.ppd,08f54c27c33f8e483dc366472ed06c6833a0fd7c7be0b543a776b556146ab419,1284DeviceID.MDL,exact-normalized
+WP-4091 SERIES,1.7.17,Epson-WP-4091_Series-epson-escpr-en.ppd,5fdf69e693fac2c90bf6ab22c142514a7ab812c5bb5aefcca2432bb344a9d4bb,1284DeviceID.MDL,exact-normalized
+WP-4092 SERIES,1.7.17,Epson-WP-4092_Series-epson-escpr-en.ppd,4275390cc142eef2d59f9d8f3041291a4797228eac3f395008926c4ccc975e3c,1284DeviceID.MDL,exact-normalized
+WP-4095 SERIES,1.7.17,Epson-WP-4095_Series-epson-escpr-en.ppd,3e31cda2e6914c463060c2641754eaa4f3053e9e50ea19762f1285c76c5c8e42,1284DeviceID.MDL,exact-normalized
+WP-4511 SERIES,1.7.17,Epson-WP-4511_Series-epson-escpr-en.ppd,3d8f3884404a4ce59d76de2ab146b0f49ab08cda654d2cbd1cddcbf532fce352,1284DeviceID.MDL,exact-normalized
+WP-4515 SERIES,1.7.17,Epson-WP-4515_Series-epson-escpr-en.ppd,0ea750f1ab18c1e900dc030877d2f1ea904dd7767096f8369bc834320f9ce149,1284DeviceID.MDL,exact-normalized
+WP-4520 SERIES,1.7.17,Epson-WP-4520_Series-epson-escpr-en.ppd,3e50b8bf4939081090125661d1ec11a20b4e14307937eed5fb6b90eb06b085f9,1284DeviceID.MDL,exact-normalized
+WP-4521 SERIES,1.7.17,Epson-WP-4521_Series-epson-escpr-en.ppd,fd43c88467377503c94e398230c74e90568580bd0680299842597a7b979400b2,1284DeviceID.MDL,exact-normalized
+WP-4525 SERIES,1.7.17,Epson-WP-4525_Series-epson-escpr-en.ppd,ab7eb6d1b0781f97d7e4cbea512ee55e2b8653c1eb1994181fca5b21c63e0e3b,1284DeviceID.MDL,exact-normalized
+WP-4530 SERIES,1.7.17,Epson-WP-4530_Series-epson-escpr-en.ppd,4f083069cbb2d1b0f5ba7d25daa91239d259b7a6eb79ff02c3ab6b0a3f907f04,1284DeviceID.MDL,exact-normalized
+WP-4531 SERIES,1.7.17,Epson-WP-4531_Series-epson-escpr-en.ppd,7fe03531722ebd0102a66286b8345003f6b484566adb45157e1a51634b503553,1284DeviceID.MDL,exact-normalized
+WP-4533 SERIES,1.7.17,Epson-WP-4533_Series-epson-escpr-en.ppd,70d3ab254ccc370bc22d30deeb94ab39006ba087372b0d538e965985cf8b5b18,1284DeviceID.MDL,exact-normalized
+WP-4535 SERIES,1.7.17,Epson-WP-4535_Series-epson-escpr-en.ppd,7be889e56d568b413e300182e045d0c8b94b6db4a86e27231d8251019892a3b3,1284DeviceID.MDL,exact-normalized
+WP-4540 SERIES,1.7.17,Epson-WP-4540_Series-epson-escpr-en.ppd,055facb99ae8843e39c6a39b9b704edc75ebdef53ed869d69173a6f0268c75b9,1284DeviceID.MDL,exact-normalized
+WP-4545 SERIES,1.7.17,Epson-WP-4545_Series-epson-escpr-en.ppd,0f667744e10e973cc6f9a8b2c996d682d33687930c12bf2d5fc616b22d2807fd,1284DeviceID.MDL,exact-normalized
+WP-4590 SERIES,1.7.17,Epson-WP-4590_Series-epson-escpr-en.ppd,be211c6e78c7335526ae6a135020ca7e716f49f4aa2bc1318d78902f7e0df903,1284DeviceID.MDL,exact-normalized
+WP-4592 SERIES,1.7.17,Epson-WP-4592_Series-epson-escpr-en.ppd,8fc8496642a2a90410df2c0b9e4e043471bd518a9c3aa0592260da434a69872d,1284DeviceID.MDL,exact-normalized
+WP-4595 SERIES,1.7.17,Epson-WP-4595_Series-epson-escpr-en.ppd,0279a54b915fae05deefd0dd4cff4289049054b9629abf775c9819c361efca06,1284DeviceID.MDL,exact-normalized

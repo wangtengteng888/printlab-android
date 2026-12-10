@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="org.localprint.mobile" android:versionCode="54" android:versionName="0.9.16">
+    <uses-sdk android:minSdkVersion="23" android:targetSdkVersion="33"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES"/>
+    <permission android:name="org.localprint.mobile.permission.DRIVER" android:protectionLevel="signature"/>
+    <uses-permission android:name="org.localprint.mobile.permission.DRIVER"/>
+    <queries>
+        <package android:name="org.localprint.driver.postscript"/>
+    </queries>
+    <uses-permission android:name="android.permission.READ_CALENDAR"/>
+    <uses-permission android:name="android.permission.READ_CONTACTS"/>
+    <uses-permission android:name="android.permission.READ_CALL_LOG"/>
+    <uses-permission android:name="android.permission.READ_SMS"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT"/>
+    <uses-permission android:name="android.permission.BLUETOOTH" android:maxSdkVersion="30"/>
+    <uses-feature android:name="android.hardware.usb.host" android:required="false"/>
+    <application android:label="@string/app_name" android:description="@string/app_description" android:icon="@drawable/ic_offline_print" android:theme="@android:style/Theme.Material.Light" android:usesCleartextTraffic="true" android:allowBackup="false">
+        <activity android:name=".MainActivity" android:exported="true">
+            <intent-filter><action android:name="android.intent.action.SEND"/><category android:name="android.intent.category.DEFAULT"/><data android:mimeType="*/*"/></intent-filter>
+            <intent-filter><action android:name="android.intent.action.SEND_MULTIPLE"/><category android:name="android.intent.category.DEFAULT"/><data android:mimeType="image/*"/></intent-filter>
+            <intent-filter><action android:name="android.intent.action.VIEW"/><category android:name="android.intent.category.DEFAULT"/><data android:scheme="content"/><data android:mimeType="application/pdf"/><data android:mimeType="image/*"/><data android:mimeType="text/plain"/></intent-filter>
+        </activity>
+        <activity android:name=".PreviewActivity" android:exported="false"/>
+        <activity android:name=".MailActivity" android:exported="false"/>
+        <activity android:name=".PdfLayoutActivity" android:exported="false"/>
+        <activity android:name=".DirectDeviceActivity" android:exported="false"/>
+        <activity android:name=".UsbPrintActivity" android:exported="true" android:launchMode="singleTop" android:theme="@style/UsbPrintTheme">
+            <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+            <intent-filter><action android:name="android.hardware.usb.action.USB_DEVICE_ATTACHED"/></intent-filter>
+            <meta-data android:name="android.hardware.usb.action.USB_DEVICE_ATTACHED" android:resource="@xml/usb_printers"/>
+        </activity>
+        <activity android:name=".DriverProfilesActivity" android:exported="false"/>
+        <activity android:name=".DriverInstallActivity" android:exported="false"/>
+        <provider android:name=".DriverApkProvider" android:authorities="org.localprint.mobile.driverapk"
+            android:exported="false" android:grantUriPermissions="true"/>
+        <activity android:name=".IppActivity" android:exported="true"/>
+        <activity android:name=".RecordsActivity" android:exported="false"/>
+        <service android:name=".UsbPdfPreviewService" android:exported="false" android:process=":pdf_preview"/>
+        <service android:name=".LocalPrintService" android:exported="true"
+            android:permission="android.permission.BIND_PRINT_SERVICE" android:label="本地 IPP 打印">
+            <intent-filter><action android:name="android.printservice.PrintService"/></intent-filter>
+            <meta-data android:name="android.printservice" android:resource="@xml/local_print_service"/>
+        </service>
+    </application>
+</manifest>

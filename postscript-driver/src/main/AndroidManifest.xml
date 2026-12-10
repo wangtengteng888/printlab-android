@@ -1,0 +1,9 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="org.localprint.driver.postscript" android:versionCode="1" android:versionName="1.0">
+    <uses-sdk android:minSdkVersion="23" android:targetSdkVersion="33"/>
+    <queries><package android:name="org.localprint.mobile"/></queries>
+    <application android:label="本地打印 PostScript 驱动" android:allowBackup="false">
+        <provider android:name=".RenderProvider" android:authorities="org.localprint.driver.postscript.render"
+            android:permission="org.localprint.mobile.permission.DRIVER" android:exported="true"/>
+    </application>
+</manifest>

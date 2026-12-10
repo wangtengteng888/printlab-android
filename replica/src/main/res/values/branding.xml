@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">打印工坊</string>
+    <string name="app_description">安卓打印助手</string>
+    <style name="UsbPrintTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:colorAccent">#3154C8</item>
+        <item name="android:windowBackground">#EDF1F7</item>
+        <item name="android:statusBarColor">#FFFFFF</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">#172334</item>
+    </style>
+</resources>
