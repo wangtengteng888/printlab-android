@@ -54,6 +54,10 @@ public final class PclRenderer {
 
     private static void writePage(PdfRenderer.Page page, OutputStream out, boolean letter,
                                   int width, int height, int offset, int threshold) throws IOException {
+        // PCL X starts at the logical page origin. Keep raster rows byte-aligned.
+        int logicalWidth = letter ? 2400 : 2338;
+        width = Math.min(width, logicalWidth & ~7);
+        int horizontalOffset = (logicalWidth - width) / 2;
         float scale = Math.min((float) width / page.getWidth(), (float) height / page.getHeight());
         Matrix placement = new Matrix();
         placement.setScale(scale, scale);
@@ -64,7 +68,7 @@ public final class PclRenderer {
             bitmap.eraseColor(Color.WHITE);
             page.render(bitmap, null, placement, PdfRenderer.Page.RENDER_MODE_FOR_PRINT);
             ascii(out, ESC + "&l" + (letter ? 2 : 26) + "a0o0s0E" + ESC + "&u300D"
-                    + ESC + "*p" + offset + "x" + offset + "Y" + ESC + "*t300R" + ESC + "*r" + width + "S"
+                    + ESC + "*p" + horizontalOffset + "x" + offset + "Y" + ESC + "*t300R" + ESC + "*r" + width + "S"
                     + ESC + "*r" + height + "T" + ESC + "*r1A" + ESC + "*b0M");
             int[] pixels = new int[width];
             byte[] row = new byte[width / 8];
