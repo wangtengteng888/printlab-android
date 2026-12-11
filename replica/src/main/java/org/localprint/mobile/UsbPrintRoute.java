@@ -22,6 +22,11 @@ final class UsbPrintRoute {
         this.renderer = renderer;
     }
     boolean supported() { return format != null || raw != UsbPrintLanguage.Driver.UNKNOWN; }
+    private static boolean colorPostScript(UsbDevice device) {
+        // The Pad has recorded the M153–M154 family on this USB identity.
+        return device.getVendorId() == 0x03f0 && device.getProductId() == 0xae2a;
+    }
+
     boolean usesM329Profile() { return raw == UsbPrintLanguage.Driver.PCL; }
 
     static UsbPrintRoute probe(UsbManager manager, UsbDevice device) {
@@ -52,6 +57,8 @@ final class UsbPrintRoute {
                     notes.append("普通打印作业格式：").append(selected.mime);
                     if (selected.width > 0) notes.append(selected.rgb ? " · 彩色 " : " · 灰度 ")
                             .append(selected.dpi).append(" dpi · ").append(selected.media);
+                    if (selected.mime.equals(UsbIppFormat.PS))
+                        notes.append(colorPostScript(device) ? " · 彩色 · 300 dpi" : " · 灰度 · 300 dpi");
                     if (selected.mime.equals(UsbIppFormat.JPEG)) notes.append(" · 仅单页 PDF");
                     return new UsbPrintRoute(face,selected,UsbPrintLanguage.Driver.UNKNOWN,notes.toString());
                 }
@@ -70,6 +77,11 @@ final class UsbPrintRoute {
                 notes.append(cmd.isEmpty() ? "未读到 CMD" : "CMD="+cmd).append("\n");
                 if (driver != UsbPrintLanguage.Driver.UNKNOWN) {
                     notes.append(cmd.isEmpty() ? "按 M329 型号规则选择 " : "按命令集选择 ").append(driver);
+                    if (driver == UsbPrintLanguage.Driver.POSTSCRIPT) {
+                        boolean color = colorPostScript(device);
+                        renderer = (source, job) -> org.localprint.driver.postscript.HostPostScript.write(source, job, color);
+                        notes.append(color ? " · 彩色 · 300 dpi" : " · 灰度 · 300 dpi");
+                    }
                     if (driver == UsbPrintLanguage.Driver.PCL5) notes.append(" · 黑白单面 · 300 dpi · A4/Letter");
                     if (driver == UsbPrintLanguage.Driver.PCL_LASER)
                         notes.append(" · PCL Mode 2 · 黑白单面 · 600 dpi · A4/Letter");
@@ -151,7 +163,8 @@ final class UsbPrintRoute {
             File payload = input;
             if (!format.mime.equals(UsbIppFormat.PDF)) {
                 encoded = File.createTempFile("usb-encoded-", ".job", app.getCacheDir());
-                if (format.mime.equals(UsbIppFormat.PS)) org.localprint.driver.postscript.HostPostScript.write(input,encoded);
+                if (format.mime.equals(UsbIppFormat.PS))
+                    org.localprint.driver.postscript.HostPostScript.write(input, encoded, colorPostScript(live));
                 else UsbRasterDocument.convert(input,encoded,format);
                 payload = encoded;
             }
