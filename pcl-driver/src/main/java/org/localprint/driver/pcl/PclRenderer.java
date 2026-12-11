@@ -13,6 +13,10 @@ import java.util.Arrays;
 public final class PclRenderer {
     private static final String ESC = "\u001b";
     private static final String UEL = ESC + "%-12345X";
+    private static final int[][] HALFTONE = {
+        { 8, 136,  40, 168}, {200,  72, 232, 104},
+        {56, 184,  24, 152}, {248, 120, 216,  88}
+    };
 
     static int write(ParcelFileDescriptor pdf, OutputStream out) throws IOException {
         return write(pdf, out, 2400, 3150, 2336, 3350, 65, 128);
@@ -71,21 +75,59 @@ public final class PclRenderer {
                     + ESC + "*p" + horizontalOffset + "x" + offset + "Y" + ESC + "*t300R" + ESC + "*r" + width + "S"
                     + ESC + "*r" + height + "T" + ESC + "*r1A" + ESC + "*b0M");
             int[] pixels = new int[width];
+            int[][] grayRows = new int[5][width];
+            for (int i = 0; i < grayRows.length; i++) {
+                readGrayRow(bitmap, Math.min(height - 1, Math.max(0, i - 2)), pixels, grayRows[i]);
+            }
             byte[] row = new byte[width / 8];
             byte[] header = (ESC + "*b" + row.length + "W").getBytes(StandardCharsets.US_ASCII);
             for (int y = 0; y < height; y++) {
-                bitmap.getPixels(pixels, 0, width, 0, y, width, 1);
+                int[] above = grayRows[y % 5], below = grayRows[(y + 4) % 5];
+                int[] current = grayRows[(y + 2) % 5];
+                int[] previous = grayRows[(y + 1) % 5], next = grayRows[(y + 3) % 5];
                 Arrays.fill(row, (byte) 0);
                 for (int x = 0; x < width; x++) {
-                    int color = pixels[x];
-                    int gray = 77 * Color.red(color) + 150 * Color.green(color) + 29 * Color.blue(color);
-                    if (gray < threshold * 256) row[x / 8] |= 128 >> (x % 8);
+                    int gray = current[x];
+                    int screen = HALFTONE[y & 3][x & 3] + threshold - 128;
+                    if (gray == 0 || (gray < 255 && (gray < screen
+                            || preserveStroke(x, gray, current, above, below, previous, next)))) {
+                        row[x / 8] |= 128 >> (x % 8);
+                    }
                 }
                 out.write(header);
                 out.write(row);
+                readGrayRow(bitmap, Math.min(height - 1, y + 3), pixels, above);
             }
             ascii(out, ESC + "*rC\f");
         } finally { bitmap.recycle(); }
+    }
+
+    private static void readGrayRow(Bitmap bitmap, int y, int[] pixels, int[] gray) {
+        int width = pixels.length;
+        bitmap.getPixels(pixels, 0, width, 0, y, width, 1);
+        for (int x = 0; x < width; x++) {
+            int color = pixels[x];
+            gray[x] = (77 * Color.red(color) + 150 * Color.green(color) + 29 * Color.blue(color)) >> 8;
+        }
+    }
+
+    private static boolean preserveStroke(int x, int gray, int[] row, int[] above, int[] below,
+                                          int[] previous, int[] next) {
+        if (gray > 225 || x < 2 || x >= row.length - 2) return false;
+        // A narrow dark stroke has lighter pixels on both sides of its cross section.
+        int light = gray + 28;
+        if ((row[x - 2] >= light && row[x + 2] >= light)
+                || (above[x] >= light && below[x] >= light)
+                || (above[x - 2] >= light && below[x + 2] >= light)
+                || (above[x + 2] >= light && below[x - 2] >= light)) return true;
+
+        // Keep the stronger antialiasing pixels along boundaries of small dark glyphs.
+        return gray <= 180 && (darkBoundary(row[x - 1], row[x + 1])
+                || darkBoundary(previous[x], next[x]));
+    }
+
+    private static boolean darkBoundary(int a, int b) {
+        return (a < 112 && b >= 238) || (b < 112 && a >= 238);
     }
 
     private static void ascii(OutputStream out, String command) throws IOException {
