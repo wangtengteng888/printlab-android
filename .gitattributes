@@ -1,0 +1,2 @@
+*.pdf binary
+third-party/pdfbox-android/*.txt -text

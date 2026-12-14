@@ -1,0 +1,28 @@
+[
+ {
+  "brand": "HP",
+  "model": "HP ColorLaserJet M153-M154",
+  "model_key": "HP ColorLaserJet M153-M154",
+  "expected": "POSTSCRIPT",
+  "device_id": "MFG:HP;MDL:HP ColorLaserJet M153-M154;CLS:PRINTER;CMD:PJL,PML,PCLXL,PWG_RASTER,URP,PCL,PDF,POSTSCRIPT;",
+  "vid": 1008,
+  "pid": 44586,
+  "cases": [
+   "HP ColorLaserJet M153-M154, field command list"
+  ],
+  "want": "submitted"
+ },
+ {
+  "brand": "XEROX",
+  "model": "Xerox Phaser 2135",
+  "model_key": "phaser 2135",
+  "expected": "POSTSCRIPT",
+  "device_id": "MFG:Xerox;MDL:Xerox Phaser 2135;CMD:PCL,POSTSCRIPT,PJL;",
+  "vid": null,
+  "pid": null,
+  "cases": [
+   "foomatic/Xerox-Phaser_2135.xml"
+  ],
+  "want": "submitted"
+ }
+]

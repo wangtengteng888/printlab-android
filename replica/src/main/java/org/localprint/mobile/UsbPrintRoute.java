@@ -29,6 +29,22 @@ final class UsbPrintRoute {
 
     boolean usesM329Profile() { return raw == UsbPrintLanguage.Driver.PCL; }
 
+    // Do not infer direct PDF support from a device name or an unrelated interface.
+    UsbPrintRoute forDocument(UsbPdfPreview preview) {
+        if (preview != null && preview.pdfX && format != null && format.alsoPdf)
+            return new UsbPrintRoute(face, UsbIppFormat.pdf(), raw, details);
+        return this;
+    }
+
+    boolean nativePdf() {
+        return format == null ? raw == UsbPrintLanguage.Driver.PDF
+                : UsbIppFormat.PDF.equals(format.mime);
+    }
+
+    File printSource(UsbPdfPreview preview) {
+        return nativePdf() ? preview.original : preview.file;
+    }
+
     static UsbPrintRoute probe(UsbManager manager, UsbDevice device) {
         StringBuilder notes = new StringBuilder();
         UsbInterface traditional = DirectHardware.printerInterface(device);

@@ -1,0 +1,121 @@
+[
+  {
+    "brand": "BROTHER",
+    "model": "Brother 1500PC",
+    "model_key": "1500pc",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:Brother;MDL:1500PC;CMD:PT-CBP;",
+    "vid": 4617,
+    "pid": 20778,
+    "cases": [
+      "foomatic/Brother-PT-1500PC.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 10,
+    "probe_route": "PTOUCH",
+    "probe_media": "label-standard",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "BROTHER",
+    "model": "Brother 2300",
+    "model_key": "2300",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:Brother;MDL:2300;CMD:PT-CBP;",
+    "vid": 4617,
+    "pid": 20783,
+    "cases": [
+      "foomatic/Brother-PT-2300.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 15,
+    "probe_route": "PTOUCH",
+    "probe_media": "label-standard",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "BROTHER",
+    "model": "Brother 2420PC",
+    "model_key": "2420pc",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:Brother;MDL:2420PC;CMD:PT-CBP;",
+    "vid": 4617,
+    "pid": 20784,
+    "cases": [
+      "foomatic/Brother-PT-2420PC.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 16,
+    "probe_route": "PTOUCH",
+    "probe_media": "label-standard",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "BROTHER",
+    "model": "Brother 2450DX",
+    "model_key": "2450dx",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:Brother;MDL:2450DX;CMD:PT-CBP;",
+    "vid": 4617,
+    "pid": 20785,
+    "cases": [
+      "foomatic/Brother-PT-2450DX.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 17,
+    "probe_route": "PTOUCH",
+    "probe_media": "label-standard",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "BROTHER",
+    "model": "Brother 2500PC",
+    "model_key": "2500pc",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:Brother;MDL:2500PC;CMD:PT-CBP;",
+    "vid": 4617,
+    "pid": 20786,
+    "cases": [
+      "foomatic/Brother-PT-2500PC.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 18,
+    "probe_route": "PTOUCH",
+    "probe_media": "label-standard",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "BROTHER",
+    "model": "Brother 2600",
+    "model_key": "2600",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:Brother;MDL:2600;CMD:PT-CBP;",
+    "vid": 4617,
+    "pid": 20787,
+    "cases": [
+      "foomatic/Brother-PT-2600.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 19,
+    "probe_route": "PTOUCH",
+    "probe_media": "label-standard",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "BROTHER",
+    "model": "Brother 2610",
+    "model_key": "2610",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:Brother;MDL:2610;CMD:PT-CBP;",
+    "vid": 4617,
+    "pid": 20788,
+    "cases": [
+      "foomatic/Brother-PT-2610.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 20,
+    "probe_route": "PTOUCH",
+    "probe_media": "label-standard",
+    "probe_mode": "model-default"
+  }
+]

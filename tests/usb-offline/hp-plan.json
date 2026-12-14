@@ -1,0 +1,24 @@
+[
+ {
+  "name": "details-urf",
+  "fixtures": "fixtures/details-urf.json",
+  "pdf": "A4-detail.pdf",
+  "expected": "fa658d3d8063409b937d5c2fd7d8c447914ff59c23b5e01d0e86534e7ad01853",
+  "runner": "runner/ipp/replay.py",
+  "sha256": "1a27b212110e4d41d4fd38cf9ee5b83652630514f5b97f5e6a8a78c84e4eec63"
+ },
+ {
+  "name": "details-pcl",
+  "fixtures": "fixtures/details-pcl.json",
+  "pdf": "A4-detail.pdf",
+  "expected": "da7640073cae86b8e439e955d82147cade9b352f99401120f96627303e0e7f66",
+  "sha256": "1a27b212110e4d41d4fd38cf9ee5b83652630514f5b97f5e6a8a78c84e4eec63"
+ },
+ {
+  "name": "details-color",
+  "fixtures": "fixtures/details-color.json",
+  "pdf": "A4-detail.pdf",
+  "expected": "a34e3a6dfb093bf4a9604e2e64497e1ae5bdcd805dc6d29e05a88735b1cafd0a",
+  "sha256": "1a27b212110e4d41d4fd38cf9ee5b83652630514f5b97f5e6a8a78c84e4eec63"
+ }
+]

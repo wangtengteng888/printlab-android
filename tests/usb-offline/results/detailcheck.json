@@ -1,0 +1,107 @@
+{
+  "color": {
+    "bounds": [
+      103,
+      103,
+      2375,
+      3404
+    ],
+    "lines": [
+      {
+        "horizontal": 1.0,
+        "vertical": 1.0,
+        "max_gap": 0,
+        "detected": 32
+      },
+      {
+        "horizontal": 1.0,
+        "vertical": 1.0,
+        "max_gap": 0,
+        "detected": 32
+      },
+      {
+        "horizontal": 1.0,
+        "vertical": 1.0,
+        "max_gap": 0,
+        "detected": 32
+      }
+    ],
+    "ink": [
+      2177,
+      3138,
+      4307,
+      5538,
+      6989
+    ]
+  },
+  "urf": {
+    "bounds": [
+      104,
+      103,
+      2375,
+      3404
+    ],
+    "lines": [
+      {
+        "horizontal": 1.0,
+        "vertical": 1.0,
+        "max_gap": 0,
+        "detected": 32
+      },
+      {
+        "horizontal": 1.0,
+        "vertical": 1.0,
+        "max_gap": 0,
+        "detected": 32
+      },
+      {
+        "horizontal": 1.0,
+        "vertical": 1.0,
+        "max_gap": 0,
+        "detected": 32
+      }
+    ],
+    "ink": [
+      2175,
+      3116,
+      4303,
+      5547,
+      7045
+    ]
+  },
+  "pcl": {
+    "bounds": [
+      169,
+      184,
+      2310,
+      3295
+    ],
+    "lines": [
+      {
+        "horizontal": 1.0,
+        "vertical": 1.0,
+        "max_gap": 0,
+        "detected": 32
+      },
+      {
+        "horizontal": 1.0,
+        "vertical": 1.0,
+        "max_gap": 0,
+        "detected": 32
+      },
+      {
+        "horizontal": 1.0,
+        "vertical": 1.0,
+        "max_gap": 0,
+        "detected": 32
+      }
+    ],
+    "ink": [
+      2734,
+      3677,
+      4805,
+      6015,
+      7489
+    ]
+  }
+}

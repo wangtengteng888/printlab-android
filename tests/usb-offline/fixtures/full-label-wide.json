@@ -1,0 +1,121 @@
+[
+  {
+    "brand": "BROTHER",
+    "model": "Brother 3600",
+    "model_key": "3600",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:Brother;MDL:3600;CMD:PT-CBP;",
+    "vid": 4617,
+    "pid": 20789,
+    "cases": [
+      "foomatic/Brother-PT-3600.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 21,
+    "probe_route": "PTOUCH",
+    "probe_media": "label-wide",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "BROTHER",
+    "model": "Brother 550A",
+    "model_key": "550a",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:Brother;MDL:550A;CMD:PT-CBP;",
+    "vid": 4617,
+    "pid": 20790,
+    "cases": [
+      "foomatic/Brother-PT-550A.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 22,
+    "probe_route": "PTOUCH",
+    "probe_media": "label-wide",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "BROTHER",
+    "model": "Brother 9200DX",
+    "model_key": "9200dx",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:Brother;MDL:9200DX;CMD:PT-CBP;",
+    "vid": 4617,
+    "pid": 20791,
+    "cases": [
+      "foomatic/Brother-PT-9200DX.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 23,
+    "probe_route": "PTOUCH",
+    "probe_media": "label-wide",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "BROTHER",
+    "model": "Brother 9200PC",
+    "model_key": "9200pc",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:Brother;MDL:9200PC;CMD:PT-CBP;",
+    "vid": 4617,
+    "pid": 20792,
+    "cases": [
+      "foomatic/Brother-PT-9200PC.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 24,
+    "probe_route": "PTOUCH",
+    "probe_media": "label-wide",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "BROTHER",
+    "model": "Brother 9400",
+    "model_key": "9400",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:Brother;MDL:9400;CMD:PT-CBP;",
+    "vid": 4617,
+    "pid": 20793,
+    "cases": [
+      "foomatic/Brother-PT-9400.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 25,
+    "probe_route": "PTOUCH",
+    "probe_media": "label-wide",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "BROTHER",
+    "model": "Brother 9500PC",
+    "model_key": "9500pc",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:Brother;MDL:9500PC;CMD:PT-CBP;",
+    "vid": 4617,
+    "pid": 20794,
+    "cases": [
+      "foomatic/Brother-PT-9500PC.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 26,
+    "probe_route": "PTOUCH",
+    "probe_media": "label-wide",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "BROTHER",
+    "model": "Brother 9600",
+    "model_key": "9600",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:Brother;MDL:9600;CMD:PT-CBP;",
+    "vid": 4617,
+    "pid": 20795,
+    "cases": [
+      "foomatic/Brother-PT-9600.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 27,
+    "probe_route": "PTOUCH",
+    "probe_media": "label-wide",
+    "probe_mode": "model-default"
+  }
+]

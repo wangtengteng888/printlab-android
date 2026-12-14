@@ -10,7 +10,7 @@ import java.io.File;
 import java.io.FileOutputStream;
 import java.io.IOException;
 import java.io.OutputStream;
-import java.util.Arrays;
+import org.localprint.driver.pcl.PclRenderer.RowHalftone;
 
 /** A4, 360 dpi, black-ink ESC/P2 raster for the Epson XP-200/205/410 family. */
 final class Escp2RasterDocument {
@@ -41,8 +41,8 @@ final class Escp2RasterDocument {
     }
 
     private static void writePage(PdfRenderer.Page page, OutputStream job) throws IOException {
-        Bitmap bitmap = Bitmap.createBitmap(WIDTH, BAND, Bitmap.Config.ARGB_8888);
-        int[] pixels = new int[WIDTH];
+        Bitmap bitmap = Bitmap.createBitmap(WIDTH, BAND + 2 * RowHalftone.OVERLAP, Bitmap.Config.ARGB_8888);
+        RowHalftone halftone = new RowHalftone(WIDTH, 128);
         byte[] row = new byte[WIDTH / 8];
         float scale = Math.min((float)WIDTH / page.getWidth(), (float)HEIGHT / page.getHeight());
         float x = (WIDTH - page.getWidth() * scale) / 2;
@@ -52,28 +52,15 @@ final class Escp2RasterDocument {
             for (int band = 0; band < HEIGHT; band += BAND) {
                 bitmap.eraseColor(Color.WHITE);
                 placement.setScale(scale, scale);
-                placement.postTranslate(x, y - band);
+                placement.postTranslate(x, y - band + RowHalftone.OVERLAP);
                 page.render(bitmap, null, placement, PdfRenderer.Page.RENDER_MODE_FOR_PRINT);
+                halftone.start(bitmap, RowHalftone.OVERLAP, band, HEIGHT);
                 int count = Math.min(BAND, HEIGHT - band);
                 for (int line = 0; line < count; line++) {
-                    bitmap.getPixels(pixels, 0, WIDTH, 0, line, WIDTH, 1);
-                    if (blackDots(pixels, row)) writeRow(job, TOP + band + line, row);
+                    if (halftone.pack(row, 0, 1)) writeRow(job, TOP + band + line, row);
                 }
             }
         } finally { bitmap.recycle(); }
-    }
-
-    private static boolean blackDots(int[] pixels, byte[] row) {
-        Arrays.fill(row, (byte)0);
-        boolean hasInk = false;
-        for (int i = 0; i < pixels.length; i++) {
-            int rgb = pixels[i];
-            int luminance = 77 * Color.red(rgb) + 150 * Color.green(rgb) + 29 * Color.blue(rgb);
-            if (luminance >= 128 * 256) continue;
-            row[i / 8] |= 0x80 >> (i & 7);
-            hasInk = true;
-        }
-        return hasInk;
     }
 
     private static void writeRow(OutputStream job, int y, byte[] row) throws IOException {

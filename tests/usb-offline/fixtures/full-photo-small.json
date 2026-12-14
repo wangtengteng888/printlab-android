@@ -1,0 +1,393 @@
+[
+  {
+    "brand": "EPSON",
+    "model": "EPSON E-150",
+    "model_key": "e-150",
+    "expected": "ESCPR",
+    "device_id": "MFG:EPSON;MDL:E-150;CMD:ESCPL2,BDC,D4,D4PX,ESCPR2;",
+    "vid": 4617,
+    "pid": 20826,
+    "cases": [
+      "foomatic/Epson-E-150.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 58,
+    "probe_route": "ESCPR",
+    "probe_media": "photo-small",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "EPSON",
+    "model": "EPSON E-200",
+    "model_key": "e-200",
+    "expected": "ESCPR",
+    "device_id": "MFG:EPSON;MDL:E-200;CMD:ESCPL2,BDC,D4,D4PX,ESCPR2;",
+    "vid": 4617,
+    "pid": 20827,
+    "cases": [
+      "foomatic/Epson-E-200.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 59,
+    "probe_route": "ESCPR",
+    "probe_media": "photo-small",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "EPSON",
+    "model": "EPSON E-300",
+    "model_key": "e-300",
+    "expected": "ESCPR",
+    "device_id": "MFG:EPSON;MDL:E-300;CMD:ESCPL2,BDC,D4,D4PX,ESCPR2;",
+    "vid": 4617,
+    "pid": 20828,
+    "cases": [
+      "foomatic/Epson-E-300.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 60,
+    "probe_route": "ESCPR",
+    "probe_media": "photo-small",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "EPSON",
+    "model": "EPSON E-330",
+    "model_key": "e-330",
+    "expected": "ESCPR",
+    "device_id": "MFG:EPSON;MDL:E-330;CMD:ESCPL2,BDC,D4,D4PX,ESCPR2;",
+    "vid": 4617,
+    "pid": 20829,
+    "cases": [
+      "foomatic/Epson-E-330.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 61,
+    "probe_route": "ESCPR",
+    "probe_media": "photo-small",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "EPSON",
+    "model": "EPSON E-330S",
+    "model_key": "e-330s",
+    "expected": "ESCPR",
+    "device_id": "MFG:EPSON;MDL:E-330S;CMD:ESCPL2,BDC,D4,D4PX,ESCPR2;",
+    "vid": 4617,
+    "pid": 20830,
+    "cases": [
+      "foomatic/Epson-E-330S.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 62,
+    "probe_route": "ESCPR",
+    "probe_media": "photo-small",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "EPSON",
+    "model": "EPSON E-340",
+    "model_key": "e-340",
+    "expected": "ESCPR",
+    "device_id": "MFG:EPSON;MDL:E-340;CMD:ESCPL2,BDC,D4,D4PX,ESCPR2;",
+    "vid": 4617,
+    "pid": 20831,
+    "cases": [
+      "foomatic/Epson-E-340.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 63,
+    "probe_route": "ESCPR",
+    "probe_media": "photo-small",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "EPSON",
+    "model": "EPSON E-350",
+    "model_key": "e-350",
+    "expected": "ESCPR",
+    "device_id": "MFG:EPSON;MDL:E-350;CMD:ESCPL2,BDC,D4,D4PX,ESCPR2;",
+    "vid": 4617,
+    "pid": 20832,
+    "cases": [
+      "foomatic/Epson-E-350.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 64,
+    "probe_route": "ESCPR",
+    "probe_media": "photo-small",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "EPSON",
+    "model": "EPSON E-360 Series",
+    "model_key": "e-360 series",
+    "expected": "ESCPR",
+    "device_id": "MFG:EPSON;MDL:E-360 Series;CMD:ESCPL2,BDC,D4,D4PX,ESCPR2;",
+    "vid": 4617,
+    "pid": 20833,
+    "cases": [
+      "foomatic/Epson-E-360_Series.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 65,
+    "probe_route": "ESCPR",
+    "probe_media": "photo-small",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "EPSON",
+    "model": "EPSON E-370 Series",
+    "model_key": "e-370 series",
+    "expected": "ESCPR",
+    "device_id": "MFG:EPSON;MDL:E-370 Series;CMD:ESCPL2,BDC,D4,D4PX,ESCPR2;",
+    "vid": 4617,
+    "pid": 20834,
+    "cases": [
+      "foomatic/Epson-E-370_Series.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 66,
+    "probe_route": "ESCPR",
+    "probe_media": "photo-small",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "EPSON",
+    "model": "EPSON E-500",
+    "model_key": "e-500",
+    "expected": "ESCPR",
+    "device_id": "MFG:EPSON;MDL:E-500;CMD:ESCPL2,BDC,D4,D4PX,ESCPR2;",
+    "vid": 4617,
+    "pid": 20835,
+    "cases": [
+      "foomatic/Epson-E-500.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 67,
+    "probe_route": "ESCPR",
+    "probe_media": "photo-small",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "EPSON",
+    "model": "EPSON E-520",
+    "model_key": "e-520",
+    "expected": "ESCPR",
+    "device_id": "MFG:EPSON;MDL:E-520;CMD:ESCPL2,BDC,D4,D4PX,ESCPR2;",
+    "vid": 4617,
+    "pid": 20836,
+    "cases": [
+      "foomatic/Epson-E-520.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 68,
+    "probe_route": "ESCPR",
+    "probe_media": "photo-small",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "EPSON",
+    "model": "EPSON E-530",
+    "model_key": "e-530",
+    "expected": "ESCPR",
+    "device_id": "MFG:EPSON;MDL:E-530;CMD:ESCPL2,BDC,D4,D4PX,ESCPR2;",
+    "vid": 4617,
+    "pid": 20837,
+    "cases": [
+      "foomatic/Epson-E-530.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 69,
+    "probe_route": "ESCPR",
+    "probe_media": "photo-small",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "EPSON",
+    "model": "EPSON E-600",
+    "model_key": "e-600",
+    "expected": "ESCPR",
+    "device_id": "MFG:EPSON;MDL:E-600;CMD:ESCPL2,BDC,D4,D4PX,ESCPR2;",
+    "vid": 4617,
+    "pid": 20838,
+    "cases": [
+      "foomatic/Epson-E-600.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 70,
+    "probe_route": "ESCPR",
+    "probe_media": "photo-small",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "EPSON",
+    "model": "EPSON E-700",
+    "model_key": "e-700",
+    "expected": "ESCPR",
+    "device_id": "MFG:EPSON;MDL:E-700;CMD:ESCPL2,BDC,D4,D4PX,ESCPR2;",
+    "vid": 4617,
+    "pid": 20839,
+    "cases": [
+      "foomatic/Epson-E-700.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 71,
+    "probe_route": "ESCPR",
+    "probe_media": "photo-small",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "EPSON",
+    "model": "EPSON E-720",
+    "model_key": "e-720",
+    "expected": "ESCPR",
+    "device_id": "MFG:EPSON;MDL:E-720;CMD:ESCPL2,BDC,D4,D4PX,ESCPR2;",
+    "vid": 4617,
+    "pid": 20840,
+    "cases": [
+      "foomatic/Epson-E-720.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 72,
+    "probe_route": "ESCPR",
+    "probe_media": "photo-small",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "EPSON",
+    "model": "EPSON E-800",
+    "model_key": "e-800",
+    "expected": "ESCPR",
+    "device_id": "MFG:EPSON;MDL:E-800;CMD:ESCPL2,BDC,D4,D4PX,ESCPR2;",
+    "vid": 4617,
+    "pid": 20841,
+    "cases": [
+      "foomatic/Epson-E-800.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 73,
+    "probe_route": "ESCPR",
+    "probe_media": "photo-small",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "EPSON",
+    "model": "EPSON E-810",
+    "model_key": "e-810",
+    "expected": "ESCPR",
+    "device_id": "MFG:EPSON;MDL:E-810;CMD:ESCPL2,BDC,D4,D4PX,ESCPR2;",
+    "vid": 4617,
+    "pid": 20842,
+    "cases": [
+      "foomatic/Epson-E-810.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 74,
+    "probe_route": "ESCPR",
+    "probe_media": "photo-small",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "EPSON",
+    "model": "EPSON E-820",
+    "model_key": "e-820",
+    "expected": "ESCPR",
+    "device_id": "MFG:EPSON;MDL:E-820;CMD:ESCPL2,BDC,D4,D4PX,ESCPR2;",
+    "vid": 4617,
+    "pid": 20843,
+    "cases": [
+      "foomatic/Epson-E-820.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 75,
+    "probe_route": "ESCPR",
+    "probe_media": "photo-small",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "EPSON",
+    "model": "EPSON E-830 Series",
+    "model_key": "e-830 series",
+    "expected": "ESCPR",
+    "device_id": "MFG:EPSON;MDL:E-830 Series;CMD:ESCPL2,BDC,D4,D4PX,ESCPR2;",
+    "vid": 4617,
+    "pid": 20844,
+    "cases": [
+      "foomatic/Epson-E-830_Series.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 76,
+    "probe_route": "ESCPR",
+    "probe_media": "photo-small",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "EPSON",
+    "model": "EPSON E-840 Series",
+    "model_key": "e-840 series",
+    "expected": "ESCPR",
+    "device_id": "MFG:EPSON;MDL:E-840 Series;CMD:ESCPL2,BDC,D4,D4PX,ESCPR2;",
+    "vid": 4617,
+    "pid": 20845,
+    "cases": [
+      "foomatic/Epson-E-840_Series.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 77,
+    "probe_route": "ESCPR",
+    "probe_media": "photo-small",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "EPSON",
+    "model": "EPSON E-850 Series",
+    "model_key": "e-850 series",
+    "expected": "ESCPR",
+    "device_id": "MFG:EPSON;MDL:E-850 Series;CMD:ESCPL2,BDC,D4,D4PX,ESCPR2;",
+    "vid": 4617,
+    "pid": 20846,
+    "cases": [
+      "foomatic/Epson-E-850_Series.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 78,
+    "probe_route": "ESCPR",
+    "probe_media": "photo-small",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "EPSON",
+    "model": "EPSON PF-70",
+    "model_key": "pf-70",
+    "expected": "ESCPR",
+    "device_id": "MFG:EPSON;MDL:PF-70;CMD:ESCPL2,BDC,D4,D4PX,ESCPR2;",
+    "vid": 4617,
+    "pid": 20820,
+    "cases": [
+      "foomatic/Epson-PF-70_Series.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 182,
+    "probe_route": "ESCPR",
+    "probe_media": "photo-small",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "EPSON",
+    "model": "EPSON PictureMate PM 245",
+    "model_key": "picturemate pm 245",
+    "expected": "ESCPR",
+    "device_id": "MFG:EPSON;MDL:PictureMate PM 245;CMD:ESCPL2,BDC,D4,D4PX,ESCPR2;",
+    "vid": 4617,
+    "pid": 20788,
+    "cases": [
+      "foomatic/Epson-PictureMate_PM_245.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 280,
+    "probe_route": "ESCPR",
+    "probe_media": "photo-small",
+    "probe_mode": "model-default"
+  }
+]

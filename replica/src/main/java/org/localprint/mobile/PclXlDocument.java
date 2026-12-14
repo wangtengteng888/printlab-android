@@ -11,7 +11,7 @@ import java.io.FileOutputStream;
 import java.io.IOException;
 import java.io.OutputStream;
 import java.nio.charset.StandardCharsets;
-import java.util.Arrays;
+import org.localprint.driver.pcl.PclRenderer.RowHalftone;
 
 /** A 300 dpi, one-bit, simplex PCL XL raster job. */
 final class PclXlDocument {
@@ -76,27 +76,23 @@ final class PclXlDocument {
         float left = (width - page.getWidth() * scale) / 2;
         float top = (height - page.getHeight() * scale) / 2;
         int stride = width / 8;
-        int[] pixels = new int[width];
+        RowHalftone halftone = new RowHalftone(width, 128);
         byte[] raster = new byte[stride * BAND_ROWS];
         Matrix transform = new Matrix();
-        Bitmap band = Bitmap.createBitmap(width, BAND_ROWS, Bitmap.Config.ARGB_8888);
+        Bitmap band = Bitmap.createBitmap(width, BAND_ROWS + 2 * RowHalftone.OVERLAP, Bitmap.Config.ARGB_8888);
         try {
             for (int row = 0; row < height; row += BAND_ROWS) {
                 int rows = Math.min(BAND_ROWS, height - row);
                 int length = rows * stride;
                 band.eraseColor(Color.WHITE);
                 transform.setScale(scale, scale);
-                transform.postTranslate(left, top - row);
+                transform.postTranslate(left, top - row + RowHalftone.OVERLAP);
                 page.render(band, null, transform, PdfRenderer.Page.RENDER_MODE_FOR_PRINT);
-                Arrays.fill(raster, 0, length, (byte) 0xff);
+                halftone.start(band, RowHalftone.OVERLAP, row, height);
                 for (int y = 0; y < rows; y++) {
-                    band.getPixels(pixels, 0, width, 0, y, width, 1);
-                    for (int x = 0; x < width; x++) {
-                        int color = pixels[x];
-                        int gray = 77 * Color.red(color) + 150 * Color.green(color) + 29 * Color.blue(color);
-                        if (gray < 128 * 256) raster[y * stride + x / 8] &= ~(0x80 >>> (x % 8));
-                    }
+                    halftone.pack(raster, y * stride, 1);
                 }
+                for (int i = 0; i < length; i++) raster[i] = (byte)~raster[i]; // PCL XL gray: zero is black.
                 word(bytes, 109, row);       // StartLine
                 word(bytes, 99, rows);       // BlockHeight
                 value(bytes, 101, 0);       // CompressMode: none

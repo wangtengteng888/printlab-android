@@ -1,0 +1,87 @@
+[
+  {
+    "brand": "BROTHER",
+    "model": "Brother 18R",
+    "model_key": "18r",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:Brother;MDL:18R;CMD:PT-CBP;",
+    "vid": 4617,
+    "pid": 20779,
+    "cases": [
+      "foomatic/Brother-PT-18R.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 11,
+    "probe_route": "PTOUCH",
+    "probe_media": "label-narrow",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "BROTHER",
+    "model": "Brother 1950",
+    "model_key": "1950",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:Brother;MDL:1950;CMD:PT-CBP;",
+    "vid": 4617,
+    "pid": 20780,
+    "cases": [
+      "foomatic/Brother-PT-1950.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 12,
+    "probe_route": "PTOUCH",
+    "probe_media": "label-narrow",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "BROTHER",
+    "model": "Brother 1950VP",
+    "model_key": "1950vp",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:Brother;MDL:1950VP;CMD:PT-CBP;",
+    "vid": 4617,
+    "pid": 20781,
+    "cases": [
+      "foomatic/Brother-PT-1950VP.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 13,
+    "probe_route": "PTOUCH",
+    "probe_media": "label-narrow",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "BROTHER",
+    "model": "Brother 1960",
+    "model_key": "1960",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:Brother;MDL:1960;CMD:PT-CBP;",
+    "vid": 4617,
+    "pid": 20782,
+    "cases": [
+      "foomatic/Brother-PT-1960.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 14,
+    "probe_route": "PTOUCH",
+    "probe_media": "label-narrow",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "BROTHER",
+    "model": "Brother PC",
+    "model_key": "pc",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:Brother;MDL:PC;CMD:PT-CBP;",
+    "vid": 4617,
+    "pid": 20796,
+    "cases": [
+      "foomatic/Brother-PT-PC.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 28,
+    "probe_route": "PTOUCH",
+    "probe_media": "label-narrow",
+    "probe_mode": "model-default"
+  }
+]

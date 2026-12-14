@@ -74,32 +74,76 @@ public final class PclRenderer {
             ascii(out, ESC + "&l" + (letter ? 2 : 26) + "a0o0s0E" + ESC + "&u300D"
                     + ESC + "*p" + horizontalOffset + "x" + offset + "Y" + ESC + "*t300R" + ESC + "*r" + width + "S"
                     + ESC + "*r" + height + "T" + ESC + "*r1A" + ESC + "*b0M");
-            int[] pixels = new int[width];
-            int[][] grayRows = new int[5][width];
-            for (int i = 0; i < grayRows.length; i++) {
-                readGrayRow(bitmap, Math.min(height - 1, Math.max(0, i - 2)), pixels, grayRows[i]);
-            }
+            RowHalftone halftone = new RowHalftone(width, threshold);
+            halftone.start(bitmap, 0, 0, height);
             byte[] row = new byte[width / 8];
             byte[] header = (ESC + "*b" + row.length + "W").getBytes(StandardCharsets.US_ASCII);
             for (int y = 0; y < height; y++) {
-                int[] above = grayRows[y % 5], below = grayRows[(y + 4) % 5];
-                int[] current = grayRows[(y + 2) % 5];
-                int[] previous = grayRows[(y + 1) % 5], next = grayRows[(y + 3) % 5];
-                Arrays.fill(row, (byte) 0);
-                for (int x = 0; x < width; x++) {
-                    int gray = current[x];
-                    int screen = HALFTONE[y & 3][x & 3] + threshold - 128;
-                    if (gray == 0 || (gray < 255 && (gray < screen
-                            || preserveStroke(x, gray, current, above, below, previous, next)))) {
-                        row[x / 8] |= 128 >> (x % 8);
-                    }
-                }
+                halftone.pack(row, 0, 1);
                 out.write(header);
                 out.write(row);
-                readGrayRow(bitmap, Math.min(height - 1, y + 3), pixels, above);
             }
             ascii(out, ESC + "*rC\f");
         } finally { bitmap.recycle(); }
+    }
+
+    /** Packs sequential page rows. Banded callers render two extra rows on each side. */
+    public static final class RowHalftone {
+        public static final int OVERLAP = 2;
+        private final int[] pixels;
+        private final int[][] rows;
+        private final int threshold;
+        private final int strokeContrast;
+        private Bitmap bitmap;
+        private int first, last, line, pageY, head;
+
+        public RowHalftone(int width, int threshold) {
+            this(width, threshold, 28);
+        }
+
+        public RowHalftone(int width, int threshold, int strokeContrast) {
+            pixels = new int[width];
+            rows = new int[2 * OVERLAP + 1][width];
+            this.threshold = threshold;
+            this.strokeContrast = strokeContrast;
+        }
+
+        public void start(Bitmap source, int bandLine, int pageY, int pageHeight) {
+            bitmap = source;
+            this.pageY = pageY;
+            line = bandLine;
+            first = Math.max(0, bandLine - pageY);
+            last = Math.min(bitmap.getHeight() - 1, bandLine + pageHeight - pageY - 1);
+            head = 0;
+            for (int i = 0; i < rows.length; i++) read(line + i - OVERLAP, rows[i]);
+        }
+
+        public boolean pack(byte[] target, int offset, int density) {
+            int bits = density == 1 ? 1 : 2;
+            int perByte = 8 / bits;
+            Arrays.fill(target, offset, offset + (pixels.length + perByte - 1) / perByte, (byte)0);
+            int[] above = rows[head], previous = rows[(head + 1) % 5], current = rows[(head + 2) % 5];
+            int[] next = rows[(head + 3) % 5], below = rows[(head + 4) % 5];
+            boolean marked = false;
+            for (int x = 0; x < pixels.length; x++) {
+                int gray = current[x];
+                int screen = HALFTONE[pageY & 3][x & 3] + threshold - 128;
+                if (gray == 0 || (gray < 255 && (gray < screen
+                        || preserveStroke(x, gray, current, above, below, previous, next, strokeContrast)))) {
+                    target[offset + x / perByte] |= density << (8 - bits * (1 + x % perByte));
+                    marked = true;
+                }
+            }
+            read(line + OVERLAP + 1, above);
+            head = (head + 1) % rows.length;
+            line++;
+            pageY++;
+            return marked;
+        }
+
+        private void read(int y, int[] row) {
+            readGrayRow(bitmap, Math.min(last, Math.max(first, y)), pixels, row);
+        }
     }
 
     private static void readGrayRow(Bitmap bitmap, int y, int[] pixels, int[] gray) {
@@ -112,10 +156,10 @@ public final class PclRenderer {
     }
 
     private static boolean preserveStroke(int x, int gray, int[] row, int[] above, int[] below,
-                                          int[] previous, int[] next) {
-        if (gray > 225 || x < 2 || x >= row.length - 2) return false;
+                                          int[] previous, int[] next, int contrast) {
+        if (gray + contrast > 253 || x < 2 || x >= row.length - 2) return false;
         // A narrow dark stroke has lighter pixels on both sides of its cross section.
-        int light = gray + 28;
+        int light = gray + contrast;
         if ((row[x - 2] >= light && row[x + 2] >= light)
                 || (above[x] >= light && below[x] >= light)
                 || (above[x - 2] >= light && below[x + 2] >= light)

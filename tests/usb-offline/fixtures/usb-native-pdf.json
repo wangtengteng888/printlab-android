@@ -1,0 +1,13 @@
+[
+ {
+  "model": "PrintLab QA PDF fixture",
+  "vid": 4617,
+  "pid": 21072,
+  "device_id": "MFG:PrintLab QA;MDL:PDF fixture;CMD:PDF;",
+  "expected": "PDF",
+  "cases": [
+   "USB native PDF"
+  ],
+  "want": "submitted"
+ }
+]

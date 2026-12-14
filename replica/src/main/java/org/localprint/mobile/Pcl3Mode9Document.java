@@ -8,6 +8,7 @@ import java.io.File;
 import java.io.FileOutputStream;
 import java.io.IOException;
 import java.io.OutputStream;
+import org.localprint.driver.pcl.PclRenderer.RowHalftone;
 import java.nio.charset.StandardCharsets;
 
 /** Classic HP PCL 3, Format 2 and Mode 9, for the verified 300 dpi monochrome modes. */
@@ -57,11 +58,13 @@ final class Pcl3Mode9Document {
     }
 
     private static void writeRows(OutputStream out, Bitmap bitmap) throws IOException {
-        int[] pixels = new int[bitmap.getWidth()];
-        byte[] row = new byte[(pixels.length + 7) / 8];
+        int width = bitmap.getWidth();
+        byte[] row = new byte[(width + 7) / 8];
+        RowHalftone halftone = new RowHalftone(width, 128);
+        halftone.start(bitmap, 0, 0, bitmap.getHeight());
         int blanks = 0;
         for (int y = 0; y < bitmap.getHeight(); y++) {
-            if (!Pcl3GuiDocument.packMonochromeRow(bitmap, y, pixels, row)) {
+            if (!halftone.pack(row, 0, 1)) {
                 blanks++;
                 continue;
             }

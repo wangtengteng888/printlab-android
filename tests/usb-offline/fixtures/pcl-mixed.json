@@ -1,0 +1,28 @@
+[
+ {
+  "brand": "HP",
+  "model": "HP LaserJet Pro M329",
+  "model_key": "HP LaserJet Pro M329",
+  "expected": "PCL",
+  "device_id": "MFG:HP;MDL:HP LaserJet Pro M329;CLS:PRINTER;CMD:PCL5C,PCLXL,POSTSCRIPT,PDF;",
+  "vid": 1008,
+  "pid": 57130,
+  "cases": [
+   "HP LaserJet Pro M329"
+  ],
+  "want": "submitted"
+ },
+ {
+  "brand": "Other",
+  "model": "RICOH SP 2300L",
+  "model_key": "sp 2300l",
+  "expected": "PCL5",
+  "device_id": "MFG:RICOH;MDL:SP 2300L;CMD:PCL5;",
+  "vid": null,
+  "pid": null,
+  "cases": [
+   "foomatic/Ricoh-SP_2300L.xml"
+  ],
+  "want": "submitted"
+ }
+]

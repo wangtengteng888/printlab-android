@@ -11,6 +11,7 @@ import java.io.File;
 import java.io.FileOutputStream;
 import java.io.IOException;
 import java.io.OutputStream;
+import org.localprint.driver.pcl.PclRenderer.RowHalftone;
 import java.nio.charset.StandardCharsets;
 
 /** 600 dpi monochrome PCL Mode 2 for the verified LaserJet office-paper profile. */
@@ -46,12 +47,12 @@ final class PclLaserDocument {
     }
 
     private static void writeRows(OutputStream out, PdfRenderer.Page page, int width, int height) throws IOException {
-        Bitmap band = Bitmap.createBitmap(width, BAND_HEIGHT, Bitmap.Config.ARGB_8888);
+        Bitmap band = Bitmap.createBitmap(width, BAND_HEIGHT + 2 * RowHalftone.OVERLAP, Bitmap.Config.ARGB_8888);
         Matrix placement = new Matrix();
         float scale = Math.min((float) width / page.getWidth(), (float) height / page.getHeight());
         float left = (width - page.getWidth() * scale) / 2;
         float top = (height - page.getHeight() * scale) / 2;
-        int[] pixels = new int[width];
+        RowHalftone halftone = new RowHalftone(width, 128);
         byte[] row = new byte[(width + 7) / 8];
         ByteArrayOutputStream packed = new ByteArrayOutputStream(row.length + 8);
         int blanks = 0;
@@ -59,10 +60,11 @@ final class PclLaserDocument {
             for (int y = 0; y < height; y += BAND_HEIGHT) {
                 band.eraseColor(Color.WHITE);
                 placement.setScale(scale, scale);
-                placement.postTranslate(left, top - y);
+                placement.postTranslate(left, top - y + RowHalftone.OVERLAP);
                 page.render(band, null, placement, PdfRenderer.Page.RENDER_MODE_FOR_PRINT);
+                halftone.start(band, RowHalftone.OVERLAP, y, height);
                 for (int line = 0; line < Math.min(BAND_HEIGHT, height - y); line++) {
-                    if (!Pcl3GuiDocument.packMonochromeRow(band, line, pixels, row)) {
+                    if (!halftone.pack(row, 0, 1)) {
                         blanks++;
                         continue;
                     }

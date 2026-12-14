@@ -1,0 +1,81 @@
+page,panel,row,column,test,35,35_median_delta,35_p99_deviation,35_fraction_above_20
+2,CMYK non-knockout,1,1,Darken,0,15,0.0,0.0
+2,CMYK non-knockout,1,2,Multiply,0,15,0.0,0.0
+2,CMYK non-knockout,1,3,Color Burn,0,15,0.0,0.0
+2,CMYK non-knockout,1,4,Lighten,0,0,0.0,0.0
+2,CMYK non-knockout,1,5,Screen,0,0,0.0,0.0
+2,CMYK non-knockout,1,6,Color Dodge,0,0,0.0,0.0
+2,CMYK non-knockout,1,7,Overlay,0,0,0.0,0.0
+2,CMYK non-knockout,1,8,Soft Light,0,0,0.0,0.0
+2,CMYK non-knockout,2,1,Hard Light,0,0,0.0,0.0
+2,CMYK non-knockout,2,2,Difference,0,15,0.0,0.0
+2,CMYK non-knockout,2,3,Exclusion,0,15,0.0,0.0
+2,CMYK non-knockout,2,4,Hue,0,12,0.0,0.0
+2,CMYK non-knockout,2,5,Saturation,0,12,0.0,0.0
+2,CMYK non-knockout,2,6,Color,0,12,0.0,0.0
+2,CMYK non-knockout,2,7,Luminosity,0,15,0.0,0.0
+2,CMYK non-knockout,2,8,Opacity 0%,0,15,0.0,0.0
+2,CMYK knockout,1,1,Darken,0,18,0.0,0.0
+2,CMYK knockout,1,2,Multiply,0,18,0.0,0.0
+2,CMYK knockout,1,3,Color Burn,0,18,1.0,0.0
+2,CMYK knockout,1,4,Lighten,0,15,1.0,0.0
+2,CMYK knockout,1,5,Screen,0,15,1.0,0.0
+2,CMYK knockout,1,6,Color Dodge,0,15,1.0,0.0
+2,CMYK knockout,1,7,Overlay,0,29,1.0,0.0
+2,CMYK knockout,1,8,Soft Light,0,29,1.0,0.0
+2,CMYK knockout,2,1,Hard Light,0,15,0.0,0.0
+2,CMYK knockout,2,2,Difference,0,15,1.0,0.0
+2,CMYK knockout,2,3,Exclusion,0,15,1.0,0.0
+2,CMYK knockout,2,4,Hue,0,8,0.0,0.0
+2,CMYK knockout,2,5,Saturation,0,8,0.0,0.0
+2,CMYK knockout,2,6,Color,0,8,0.0,0.0
+2,CMYK knockout,2,7,Luminosity,1,10,1.0,0.0
+2,CMYK knockout,2,8,Opacity 0%,0,10,1.0,0.0
+2,CMYK isolated,1,1,Darken,0,29,1.0,0.0
+2,CMYK isolated,1,2,Multiply,2,29,6.0,0.0
+2,CMYK isolated,1,3,Color Burn,1,29,6.0,0.0
+2,CMYK isolated,1,4,Lighten,3,29,10.0,0.0
+2,CMYK isolated,1,5,Screen,0,29,1.0,0.0
+2,CMYK isolated,1,6,Color Dodge,3,29,9.0,0.0
+2,CMYK isolated,1,7,Overlay,3,29,5.0,0.0
+2,CMYK isolated,1,8,Soft Light,3,29,8.0,0.0
+2,CMYK isolated,2,1,Hard Light,4,4,12.0,0.0
+2,CMYK isolated,2,2,Difference,0,17,0.0,0.0
+2,CMYK isolated,2,3,Exclusion,0,17,1.0,0.0
+2,CMYK isolated,2,4,Hue,4,9,4.0,0.0
+2,CMYK isolated,2,5,Saturation,4,9,5.0,0.0
+2,CMYK isolated,2,6,Color,4,9,4.0,0.0
+2,CMYK isolated,2,7,Luminosity,5,6,11.0,0.0
+2,CMYK isolated,2,8,Opacity 0%,0,15,1.0,0.0
+5,ICC RGB,1,1,Darken,2,10,2.0,0.0
+5,ICC RGB,1,2,Multiply,2,6,2.0,0.0
+5,ICC RGB,1,3,Color Burn,1,15,1.0,0.0
+5,ICC RGB,1,4,Lighten,1,12,3.0,0.0
+5,ICC RGB,1,5,Screen,2,7,2.0,0.0
+5,ICC RGB,1,6,Color Dodge,4,14,4.0,0.0
+5,ICC RGB,1,7,Overlay,2,13,2.0,0.0
+5,ICC RGB,1,8,Soft Light,1,9,1.0,0.0
+5,ICC RGB,2,1,Hard Light,3,14,3.0,0.0
+5,ICC RGB,2,2,Difference,1,10,1.0,0.0
+5,ICC RGB,2,3,Exclusion,1,12,1.0,0.0
+5,ICC RGB,2,4,Hue,4,10,4.0,0.0
+5,ICC RGB,2,5,Saturation,4,12,4.0,0.0
+5,ICC RGB,2,6,Color,1,4,1.0,0.0
+5,ICC RGB,2,7,Luminosity,4,10,4.0,0.0
+5,ICC RGB,2,8,Opacity 0%,0,15,0.0,0.0
+5,ICC CMYK,1,1,Darken,0,15,0.0,0.0
+5,ICC CMYK,1,2,Multiply,0,15,0.0,0.0
+5,ICC CMYK,1,3,Color Burn,0,15,0.0,0.0
+5,ICC CMYK,1,4,Lighten,0,0,0.0,0.0
+5,ICC CMYK,1,5,Screen,0,0,0.0,0.0
+5,ICC CMYK,1,6,Color Dodge,0,0,0.0,0.0
+5,ICC CMYK,1,7,Overlay,0,0,0.0,0.0
+5,ICC CMYK,1,8,Soft Light,0,0,0.0,0.0
+5,ICC CMYK,2,1,Hard Light,0,0,0.0,0.0
+5,ICC CMYK,2,2,Difference,0,9,0.0,0.0
+5,ICC CMYK,2,3,Exclusion,0,9,0.0,0.0
+5,ICC CMYK,2,4,Hue,0,12,0.0,0.0
+5,ICC CMYK,2,5,Saturation,0,12,0.0,0.0
+5,ICC CMYK,2,6,Color,0,12,0.0,0.0
+5,ICC CMYK,2,7,Luminosity,6,14,6.0,0.0
+5,ICC CMYK,2,8,Opacity 0%,0,15,0.0,0.0

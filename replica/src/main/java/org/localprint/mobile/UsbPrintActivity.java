@@ -32,6 +32,8 @@ public final class UsbPrintActivity extends Activity {
     private Button scan, rescan, permit, install, ordinary, validate, test, document, confirm, diagnostics;
     private boolean showDiagnostics;
     private Uri pdf;
+    private Uri incomingPdf;
+    private Button shared;
     private UsbPdfPreview pdfPreview;
     private UsbPdfPreviewConnection previewConnection;
     private String previewError = "";
@@ -66,10 +68,24 @@ public final class UsbPrintActivity extends Activity {
             refresh();
         });
         install=ui.button(ui.printer,"下载机型配置",true,this::downloadPcl);
+        shared=ui.button(ui.picker,"预览分享的 PDF",true,() -> {
+            if(incomingPdf==null || device==null || sending.get()) return;
+            pickerDevice=device;
+            Uri uri=incomingPdf;
+            incomingPdf=null;
+            openPreview(uri);
+            refresh();
+        });
         document=ui.button(ui.picker,"选择 PDF",true,() -> {
             pickerDevice=device;
-            startActivityForResult(new Intent(Intent.ACTION_OPEN_DOCUMENT).setType("application/pdf")
-                    .addCategory(Intent.CATEGORY_OPENABLE),1);
+            try {
+                startActivityForResult(new Intent(Intent.ACTION_OPEN_DOCUMENT).setType("application/pdf")
+                        .addCategory(Intent.CATEGORY_OPENABLE),1);
+            } catch(ActivityNotFoundException unavailable) {
+                pickerDevice=null;
+                summary("未找到文件选择器。请从文件管理器分享 PDF。");
+                refresh();
+            }
         });
         confirm=ui.button(ui.previewActions,"打印",true,this::confirmPrint);
         ui.button(ui.previewActions,"返回",false,() -> { clearPreview(); refresh(); });
@@ -81,10 +97,22 @@ public final class UsbPrintActivity extends Activity {
         f.addAction(UsbManager.ACTION_USB_DEVICE_ATTACHED); f.addAction(FINISHED);
         if(Build.VERSION.SDK_INT>=33) registerReceiver(receiver,f,RECEIVER_NOT_EXPORTED);
         else registerReceiver(receiver,f);
+        if(state!=null) incomingPdf=state.getParcelable("incomingPdf");
         if (state==null) selectAttached(getIntent());
         else if (state.getParcelable("pdf") instanceof Uri) openPreview(state.getParcelable("pdf"));
     }
     private void selectAttached(Intent intent) {
+        if(Intent.ACTION_VIEW.equals(intent.getAction()) || Intent.ACTION_SEND.equals(intent.getAction())) {
+            incomingPdf=null;
+            try {
+                Object value=Intent.ACTION_VIEW.equals(intent.getAction()) ? intent.getData()
+                        : intent.getParcelableExtra(Intent.EXTRA_STREAM);
+                if(value instanceof Uri && "content".equals(((Uri)value).getScheme())
+                        && "application/pdf".equalsIgnoreCase(intent.getType())) incomingPdf=(Uri)value;
+            } catch(RuntimeException malformed) { /* Remain on manual PDF selection. */ }
+            if(incomingPdf==null) summary("请选择可读取的 PDF 文件。");
+            return;
+        }
         if (!UsbManager.ACTION_USB_DEVICE_ATTACHED.equals(intent.getAction())) return;
         UsbDevice attached=intent.getParcelableExtra(UsbManager.EXTRA_DEVICE);
         if (attached!=null) selection=attached.getDeviceName();
@@ -96,6 +124,7 @@ public final class UsbPrintActivity extends Activity {
         super.onSaveInstanceState(b); b.putString("selection",selection); b.putString("asked",lastRequested);
         b.putParcelable("pickerAttachment",pickerDevice);
         b.putParcelable("pdf",pdf);
+        b.putParcelable("incomingPdf",incomingPdf);
         b.putBoolean("diagnostics",showDiagnostics);
         if (ordinaryAccepted && route != null) {
             b.putParcelable("ordinaryAttachment", device);
@@ -189,7 +218,8 @@ public final class UsbPrintActivity extends Activity {
         else if (!matched) hint = "未找到此机型可用的普通打印方式。";
         else if (!ordinaryAccepted) hint = "已识别。点「使用普通」确认此次打印方式。";
         else if (downloading) hint = "正在下载机型配置…";
-        else if (pclMissing) hint = "安装机型配置后即可打印。";
+        else if (pclMissing) hint = PclDriver.canDownload(this) ? "安装机型配置后即可打印。"
+                : "内置机型配置不可用，请重新安装完整的离线版。";
         else hint = "普通打印已就绪，可断网打印。";
         ui.status.setText(hint);
         ui.progress.setVisibility(busy || downloading || inspecting ? VISIBLE : GONE);
@@ -197,9 +227,13 @@ public final class UsbPrintActivity extends Activity {
         scan.setVisibility(!busy && !reviewing && (count != 1 || !matched) ? VISIBLE : GONE);
         permit.setVisibility(hasPort && !allowed && !busy ? VISIBLE : GONE);
         ordinary.setVisibility(matched && !ordinaryAccepted && !busy ? VISIBLE : GONE);
-        install.setVisibility(matched && pclMissing && ordinaryAccepted && !downloading && !busy ? VISIBLE : GONE);
+        install.setVisibility(matched && pclMissing && PclDriver.canDownload(this)
+                && ordinaryAccepted && !downloading && !busy ? VISIBLE : GONE);
+        shared.setVisibility(ready && incomingPdf!=null ? VISIBLE : GONE);
         document.setVisibility(ready ? VISIBLE : GONE);
-        ui.pickHint.setText(ready ? "先预览首页，再确认打印。" : "打印机就绪后可选文件。");
+        ui.pickHint.setText(incomingPdf!=null ? (ready ? "请先预览分享的 PDF，再确认打印。"
+                : "已收到 PDF，请先连接并确认打印机。") :
+                ready ? "先预览首页，再确认打印。" : "打印机就绪后可选文件。");
         ui.printer.setVisibility(!reviewing || ui.wide ? VISIBLE : GONE);
         ui.picker.setVisibility(reviewing ? GONE : VISIBLE);
         ui.document.setVisibility(reviewing ? VISIBLE : GONE);
@@ -277,7 +311,10 @@ public final class UsbPrintActivity extends Activity {
         if (request != 1) return;
         refresh();
         if (result != RESULT_OK || data == null || data.getData() == null) { clearPreview(); return; }
-        if (UsbPrintJob.sameAttachment(pickerDevice,device)) openPreview(data.getData());
+        if (UsbPrintJob.sameAttachment(pickerDevice,device)) {
+            incomingPdf=null;
+            openPreview(data.getData());
+        }
         else summary("打印机已断开或更换，请重新连接并选择 PDF。");
         refresh();
     }
@@ -296,7 +333,7 @@ public final class UsbPrintActivity extends Activity {
     private void clearPreview() {
         if (previewConnection != null) previewConnection.close();
         previewConnection = null;
-        if (pdfPreview != null) pdfPreview.file.delete();
+        if (pdfPreview != null) pdfPreview.delete();
         pdfPreview = null; pdf = null; pickerDevice = null; previewError = "";
         if (ui != null) ui.preview.setImageDrawable(null);
     }
@@ -307,6 +344,11 @@ public final class UsbPrintActivity extends Activity {
         String details = preview == null ? (previewError.isEmpty() ? "正在读取 PDF…" : previewError)
                 : "共 " + preview.pages + " 页 · 预览首页\n" + model;
         if (preview != null && !ready) details += "\n等待打印机就绪。";
+        if (preview != null && ready && preview.pdfX && route != null) {
+            details += route.forDocument(preview).nativePdf()
+                    ? "\nPDF/X · 将原文件发送给打印机。预览和实际印色可能不同。"
+                    : "\nPDF/X · 本机转换可能改变叠印、透明效果和颜色。请先核对样张。";
+        }
         ui.fileSummary.setText(details);
         ui.paper.setVisibility(preview == null ? GONE : VISIBLE);
         if (preview != null) ui.preview.setImageBitmap(preview.firstPage);
@@ -348,7 +390,7 @@ public final class UsbPrintActivity extends Activity {
         },"usb-validate").start();
     }
     private void send(UsbPdfPreview selected) {
-        UsbDevice target=device; UsbPrintRoute use=route;
+        UsbDevice target=device; UsbPrintRoute use=route == null ? null : route.forDocument(selected);
         if(target==null || use==null || !use.supported() || !ordinaryAccepted
                 || (use.usesM329Profile() && !PclDriver.ready(this))
                 || !manager.hasPermission(target) || !sending.compareAndSet(false,true)) return;
@@ -359,7 +401,7 @@ public final class UsbPrintActivity extends Activity {
         summary("");
         record(code+" 正在准备作业"); refresh();
         new Thread(()->{
-            File page = selected == null ? null : selected.file;
+            File page = selected == null ? null : use.printSource(selected);
             String result;
             try {
                 if (page == null) {
@@ -372,7 +414,10 @@ public final class UsbPrintActivity extends Activity {
                 result=code+" · "+label(target)+" · 未确认提交："+e.getMessage()+"。请先核对队列和出纸，勿直接重发。";
                 summary("未能确认作业提交 · " + code + "\n请先检查出纸和打印队列，详情见诊断。");
             }
-            finally { if(page!=null) page.delete(); }
+            finally {
+                if (selected != null) selected.delete();
+                else if (page != null) page.delete();
+            }
             record(result); android.util.Log.i("LocalPrintUSB",result); sending.set(false);
             app.sendBroadcast(new Intent(FINISHED).setPackage(app.getPackageName()));
         },"usb-print").start();

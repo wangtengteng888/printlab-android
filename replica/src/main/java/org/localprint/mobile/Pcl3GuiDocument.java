@@ -13,6 +13,7 @@ import java.io.IOException;
 import java.io.OutputStream;
 import java.nio.charset.StandardCharsets;
 import java.util.Arrays;
+import org.localprint.driver.pcl.PclRenderer.RowHalftone;
 
 /** PCL3GUI draft monochrome raster for the verified 300 dpi office modes. */
 final class Pcl3GuiDocument {
@@ -74,12 +75,13 @@ final class Pcl3GuiDocument {
     }
 
     private static void writeRows(OutputStream out, Bitmap bitmap, int height) throws IOException {
-        int[] pixels = new int[WIDTH];
+        RowHalftone halftone = new RowHalftone(WIDTH, 128);
+        halftone.start(bitmap, 0, 0, height);
         byte[] row = new byte[WIDTH / 8];
         ByteArrayOutputStream packed = new ByteArrayOutputStream(row.length + 8);
         int blanks = 0;
         for (int y = 0; y < height; y++) {
-            if (!packMonochromeRow(bitmap, y, pixels, row)) {
+            if (!halftone.pack(row, 0, 1)) {
                 blanks++;
                 continue;
             }

@@ -39,7 +39,7 @@ public final class UsbPdfPreviewService extends Service {
         }
         try { request.replyTo.send(reply); }
         catch (RemoteException closed) {
-            if (pdf != null) pdf.file.delete();
+            if (pdf != null) pdf.delete();
             pdf = null;
         }
         // Some older Android renderers can fail on the next document after rejecting a broken PDF.

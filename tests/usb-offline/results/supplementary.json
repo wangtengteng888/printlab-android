@@ -1,0 +1,990 @@
+{
+  "apk_sha256": "565f0c99eb2e173eb61c5763e425d31ecefe53a7d33402f529190820bc047c85",
+  "batches": {
+    "output": {
+      "results": [
+        {
+          "outcome": "submitted",
+          "route": "application/pdf",
+          "hash": "75d835574d0c0932a416ebc38edc900008f8621f562a89f5e6087af2fcc8c464",
+          "bytes": 30716,
+          "writes": 14
+        },
+        {
+          "outcome": "submitted",
+          "route": "image/urf",
+          "hash": "68cf9ad2a07fcda27b3d2fdbd4f1a3a96fd6197ab71913bca80a0fe230fa116d",
+          "bytes": 203756,
+          "writes": 77
+        }
+      ]
+    },
+    "info": {
+      "results": [
+        {
+          "outcome": "submitted",
+          "route": "application/pdf",
+          "hash": "86340bf5ed2000dd23219d3933c0b8a425caeee66797e9134a6c580eeed12b0e",
+          "bytes": 30756,
+          "writes": 14
+        },
+        {
+          "outcome": "submitted",
+          "route": "image/urf",
+          "hash": "68cf9ad2a07fcda27b3d2fdbd4f1a3a96fd6197ab71913bca80a0fe230fa116d",
+          "bytes": 203756,
+          "writes": 77
+        }
+      ]
+    },
+    "pdfa": {
+      "results": [
+        {
+          "outcome": "submitted",
+          "route": "image/urf",
+          "hash": "bbf3628017935dea8cfd8272bb67c1ef191481619a5e9026cc62cfb814bc39f4",
+          "bytes": 203756,
+          "writes": 77
+        },
+        {
+          "outcome": "submitted",
+          "route": "image/urf",
+          "hash": "68cf9ad2a07fcda27b3d2fdbd4f1a3a96fd6197ab71913bca80a0fe230fa116d",
+          "bytes": 203756,
+          "writes": 77
+        }
+      ]
+    },
+    "nameonly": {
+      "results": [
+        {
+          "outcome": "submitted",
+          "route": "image/urf",
+          "hash": "bbf3628017935dea8cfd8272bb67c1ef191481619a5e9026cc62cfb814bc39f4",
+          "bytes": 203756,
+          "writes": 77
+        },
+        {
+          "outcome": "submitted",
+          "route": "image/urf",
+          "hash": "68cf9ad2a07fcda27b3d2fdbd4f1a3a96fd6197ab71913bca80a0fe230fa116d",
+          "bytes": 203756,
+          "writes": 77
+        }
+      ]
+    },
+    "urf-x4": {
+      "results": [
+        {
+          "outcome": "submitted",
+          "route": "image/urf",
+          "hash": "8a897894d3a1af5f41b6318dae676df4c45cb230d10a125407376fa7578a7909",
+          "bytes": 6744658,
+          "writes": 2470,
+          "different_from_22": true
+        }
+      ]
+    },
+    "cjk-annotation": {
+      "cancel_zero_writes": true,
+      "job": "7dfaf7c508ad557a69efff7d9ab7b0714cf72db748e4e50476bab4ccb87c40ce"
+    },
+    "encrypted": {
+      "cancel_zero_writes": true,
+      "error": "无法预览此 PDF。请返回并选择可读取的文件。"
+    },
+    "damaged": {
+      "cancel_zero_writes": true,
+      "error": "无法预览此 PDF。请返回并选择可读取的文件。"
+    },
+    "ghent-pdf-passthrough": {
+      "results": [
+        {
+          "outcome": "submitted",
+          "route": "PDF",
+          "hash": "6d9686303ea9049350bc1b3253c22a3cc8578bd7dfcc6afeaef89cbbe37d4cbe",
+          "bytes": 15454633,
+          "writes": 1887
+        }
+      ]
+    },
+    "usb-controls": {
+      "denied": 0,
+      "detach": 0,
+      "swap": 0,
+      "double": 510
+    },
+    "pcl-a4": {
+      "results": [
+        {
+          "outcome": "submitted",
+          "route": "PCL",
+          "hash": "0aa52bd6e471afe8bea5556fd5f4ab974a42ad0e3c3a53ad943f311f927d7b69",
+          "bytes": 1001808,
+          "writes": 123
+        },
+        {
+          "outcome": "submitted",
+          "route": "PCL5",
+          "hash": "5a9d00fb4cca2f213b7a2256efc36f1f70d8b70ab3a67f88f52c4f467d40a852",
+          "bytes": 972830,
+          "writes": 119
+        }
+      ]
+    },
+    "ps-a4": {
+      "results": [
+        {
+          "outcome": "submitted",
+          "route": "POSTSCRIPT",
+          "hash": "1790fe22863b3fb8ed04cf44ceab656c9488b292b0c653720464b0890c6ae277",
+          "bytes": 1975672,
+          "writes": 242
+        },
+        {
+          "outcome": "submitted",
+          "route": "POSTSCRIPT",
+          "hash": "80c47c219b35ee8f40a8eee6c4977a5c2a0f9a50b60605c112b2d239a70caf3b",
+          "bytes": 725088,
+          "writes": 89
+        }
+      ]
+    },
+    "hp111nw-urf": {
+      "results": [
+        {
+          "outcome": "submitted",
+          "route": "image/urf",
+          "hash": "bbf3628017935dea8cfd8272bb67c1ef191481619a5e9026cc62cfb814bc39f4",
+          "bytes": 203756,
+          "writes": 77
+        }
+      ]
+    },
+    "usb-failure-retry": {
+      "results": [
+        {
+          "outcome": "expected_usb_failure",
+          "route": "PCL",
+          "hash": null,
+          "bytes": 8192,
+          "writes": 2
+        },
+        {
+          "outcome": "submitted",
+          "route": "PCL",
+          "hash": "0aa52bd6e471afe8bea5556fd5f4ab974a42ad0e3c3a53ad943f311f927d7b69",
+          "bytes": 1001808,
+          "writes": 123
+        },
+        {
+          "outcome": "unmatched",
+          "route": "UNKNOWN",
+          "hash": null,
+          "bytes": null,
+          "writes": 0
+        }
+      ]
+    },
+    "full-a4-marked": {
+      "results": [
+        {
+          "outcome": "submitted",
+          "route": "PCLXL",
+          "hash": "062ef2205167b226bc617c475c95c8e093af6586aa807f70d52b09f40fd4a2b6",
+          "bytes": 942643,
+          "writes": 116
+        },
+        {
+          "outcome": "submitted",
+          "route": "POSTSCRIPT",
+          "hash": "e45f73efc26e66fe177928c5ebf88bfb5040e6f9198b30cde8c319d1b5dce6bf",
+          "bytes": 384174,
+          "writes": 47
+        },
+        {
+          "outcome": "submitted",
+          "route": "ESCPR",
+          "hash": "3d9cf6b3a14d54341049a6d3e2ba8cbabf123ec2fce93877b47fc1fbaddc7b0b",
+          "bytes": 485137,
+          "writes": 60
+        },
+        {
+          "outcome": "submitted",
+          "route": "ESCP2",
+          "hash": "fc6552c74b5d96e2a24587bc12f8b675ecc7d459f4aa3a0e5fd9ef2ea6d18404",
+          "bytes": 21200,
+          "writes": 3
+        },
+        {
+          "outcome": "submitted",
+          "route": "PCL3GUI",
+          "hash": "dfac6f7db87d6a82b818dd9655d0e0d2337d4060f175dda08ea67f9af325f981",
+          "bytes": 58369,
+          "writes": 8
+        },
+        {
+          "outcome": "submitted",
+          "route": "PCL5",
+          "hash": "ad49263a898329cbff5cec797ca2bcb9e2671662906e6ea45774dbe5d239d110",
+          "bytes": 972830,
+          "writes": 119
+        },
+        {
+          "outcome": "submitted",
+          "route": "QPDL",
+          "hash": "b3ce3b256ddc131231af75da24415a099d715b4e086a2b80e59123a3bd3adc5f",
+          "bytes": 587964,
+          "writes": 72
+        },
+        {
+          "outcome": "submitted",
+          "route": "QPDL",
+          "hash": "6c6ee0d70b89205dbe3f4cb41c697563b28e0a490b5a0ff0f63601d3d7a47b18",
+          "bytes": 2144,
+          "writes": 1
+        },
+        {
+          "outcome": "submitted",
+          "route": "ESCP2",
+          "hash": "5311f1a11b4b4d74b2021aad9db9a50ec3df70d935ec13009d62fa83951628de",
+          "bytes": 27469,
+          "writes": 4
+        },
+        {
+          "outcome": "submitted",
+          "route": "ESCP2",
+          "hash": "caceb219a28007994325929f6424178250d49182fc73a0db1374b01212e049de",
+          "bytes": 41778,
+          "writes": 6
+        },
+        {
+          "outcome": "submitted",
+          "route": "ESCP2",
+          "hash": "d79e4608c6947fcad98c88123326134750b19ec48f9d96d92430ee12b267add8",
+          "bytes": 41749,
+          "writes": 6
+        },
+        {
+          "outcome": "submitted",
+          "route": "ESCP2",
+          "hash": "96091b8aca8f6af7ee0f10aab358a8613ea5ff1af0b5fcaf113660623fe56701",
+          "bytes": 41749,
+          "writes": 6
+        },
+        {
+          "outcome": "submitted",
+          "route": "ESCP2",
+          "hash": "cd66378864bc1f9530d69c25ea2c712d5f10bff21a68aa8bac0ca5c39964ef08",
+          "bytes": 107465,
+          "writes": 14
+        },
+        {
+          "outcome": "submitted",
+          "route": "ESCPR",
+          "hash": "d3474c825797064d75a758af487972c905bedd157c9aed297651a7176fcf897b",
+          "bytes": 485137,
+          "writes": 60
+        },
+        {
+          "outcome": "submitted",
+          "route": "ESCP2",
+          "hash": "c6d78972d39a02fbeddf6f2a04e5f793054f79a8ee8a89ae88d29aa21ea5df41",
+          "bytes": 94546,
+          "writes": 12
+        },
+        {
+          "outcome": "submitted",
+          "route": "ESCP2",
+          "hash": "833e038987f7830dcd6d4e31fc6cbc92f347ea0ffb9c44ee4e181ac1ac822e86",
+          "bytes": 28845,
+          "writes": 4
+        },
+        {
+          "outcome": "submitted",
+          "route": "ESCP2",
+          "hash": "2598e2234c0c0dc9a6caad02b02a6669ba05ed8a25a741b6f9146f47dc0b8845",
+          "bytes": 27469,
+          "writes": 4
+        },
+        {
+          "outcome": "submitted",
+          "route": "ESCP2",
+          "hash": "36fcc4dd6bef903738be51a651c4d628052a39e92706ff797370ee1b8cb1c561",
+          "bytes": 28846,
+          "writes": 4
+        },
+        {
+          "outcome": "submitted",
+          "route": "ESCP2",
+          "hash": "56a267304b33e3a87b877e9bf341de2ef2bf8ba40d3cf22930fe6ec661bd3444",
+          "bytes": 173016,
+          "writes": 22
+        },
+        {
+          "outcome": "submitted",
+          "route": "ESCP2",
+          "hash": "4228b76fd8c68137febf1fa5cac1346665ba0312bd84739b8f0e9f9a554a1f04",
+          "bytes": 324296,
+          "writes": 40
+        },
+        {
+          "outcome": "submitted",
+          "route": "ESCPR",
+          "hash": "ca7df9500c21aa51c161e19af29749340ea74a456cce4662fff5b5ceac0d4a03",
+          "bytes": 485137,
+          "writes": 60
+        },
+        {
+          "outcome": "submitted",
+          "route": "ESCP2",
+          "hash": "8f08bc6dd396e4ccb48db1c64f91f464960a76e452a6cfdfa4c93adf655a5036",
+          "bytes": 27476,
+          "writes": 4
+        },
+        {
+          "outcome": "submitted",
+          "route": "ESCPR",
+          "hash": "5212a07c49ac7ed43d1cbff96893063e99b06c7d30a8e59ae4d8502193f1d62d",
+          "bytes": 377141,
+          "writes": 47
+        },
+        {
+          "outcome": "submitted",
+          "route": "ESCP2",
+          "hash": "06f955bbc3499f9501e5cb93b06ebad7be8f187c292f23369ac4c4c1cda622c4",
+          "bytes": 28484,
+          "writes": 4
+        },
+        {
+          "outcome": "submitted",
+          "route": "ESCP2",
+          "hash": "7ad2c21d308fc93376a01ee4ea231e0e5e03cdb89d1226262d57b562f2da4b4b",
+          "bytes": 107472,
+          "writes": 14
+        },
+        {
+          "outcome": "submitted",
+          "route": "ESCP2",
+          "hash": "de1c0b842e42eb3538c69522827a55b7d3c2b59f2d01ec00c1f95650d1432eee",
+          "bytes": 94546,
+          "writes": 12
+        },
+        {
+          "outcome": "submitted",
+          "route": "ESCP2",
+          "hash": "c5fbbef62369ba1548465f1475e0aee3320a6e919874c5ae286b6394d5083e67",
+          "bytes": 1236947,
+          "writes": 151
+        },
+        {
+          "outcome": "submitted",
+          "route": "ESCPR",
+          "hash": "13687ec18eca0707f2b02dcbf16c78b22cad0b48e9465b1c1334bf056d776b87",
+          "bytes": 485137,
+          "writes": 60
+        },
+        {
+          "outcome": "submitted",
+          "route": "HBPL2",
+          "hash": "30f38bd1ee8a8b1300242cfe9990529279de28fea1ad3413f9661ba0ee81151d",
+          "bytes": 3007,
+          "writes": 1
+        },
+        {
+          "outcome": "submitted",
+          "route": "ZJSTREAM",
+          "hash": "57ad32501a267dee3ff46f357b12855dc4099a03cbbdf9119234da56255932de",
+          "bytes": 8396,
+          "writes": 2
+        },
+        {
+          "outcome": "submitted",
+          "route": "JETREADY",
+          "hash": "0c77ad80184cac619ab83b91e98951c7d2babc70b569ba4b36a89414983ba555",
+          "bytes": 846753,
+          "writes": 104
+        },
+        {
+          "outcome": "submitted",
+          "route": "PCL3GUI6",
+          "hash": "28f235730fbf494630486d9a5ad6ca95d64c85a6a3fb1a9c3708980298f7b6cb",
+          "bytes": 1996923,
+          "writes": 244
+        },
+        {
+          "outcome": "submitted",
+          "route": "PCL3GUI6",
+          "hash": "e02d00666abbb026c2810db2fc3f40c28c862fcf406f0993d76981337adc445a",
+          "bytes": 3540681,
+          "writes": 433
+        },
+        {
+          "outcome": "submitted",
+          "route": "PCL_LASER",
+          "hash": "ae2b806bd8d74d076fa086c081943d2c14c96e49cb2deb3b7e697d70cb4e4f31",
+          "bytes": 148625,
+          "writes": 19
+        },
+        {
+          "outcome": "submitted",
+          "route": "XQX",
+          "hash": "3265a4fab772152b663d08fa87421cc2a6a33fc2430aa2cef854681dd1f21431",
+          "bytes": 5052,
+          "writes": 1
+        },
+        {
+          "outcome": "submitted",
+          "route": "ZJSTREAM",
+          "hash": "cdb6c8ac0aee7c2971a09ea13b1eb729e2d01d357bec771db6dfff6ea02b21d7",
+          "bytes": 4901,
+          "writes": 1
+        },
+        {
+          "outcome": "submitted",
+          "route": "ZJSTREAM",
+          "hash": "7446754293a873ecb47ec5fa0f8febfc82bbe2d104e28a8488e6588c243eefa6",
+          "bytes": 4997,
+          "writes": 1
+        },
+        {
+          "outcome": "submitted",
+          "route": "ZJSTREAM",
+          "hash": "f4e3942e7bf94a4b22d65e8b200919b3285be33ebd9617c7001339862b7ddb5d",
+          "bytes": 5469,
+          "writes": 1
+        },
+        {
+          "outcome": "submitted",
+          "route": "PCL3",
+          "hash": "b447410440a3edb282ce699bd5acaf534d10854e0c37a24224d31aa383f09c0d",
+          "bytes": 832163,
+          "writes": 102
+        },
+        {
+          "outcome": "submitted",
+          "route": "LIDIL",
+          "hash": "9301ee0dcbcb41e211f8ceed8c4e3fee87c2c8adf7b8354244cbfa40380c2bcc",
+          "bytes": 1517587,
+          "writes": 186
+        },
+        {
+          "outcome": "submitted",
+          "route": "PCL3",
+          "hash": "febf00dcf24ec97e1654faec07197e38ad779b81e51b0b4eeeb481bb68bd9b22",
+          "bytes": 867223,
+          "writes": 106
+        },
+        {
+          "outcome": "submitted",
+          "route": "PCL3GUI",
+          "hash": "e302142498b6a88078605316dfb85f50ff9ecbfc7ef95aa0dfe3e0f2ddc3f62b",
+          "bytes": 58369,
+          "writes": 8
+        },
+        {
+          "outcome": "submitted",
+          "route": "LAVAFLOW",
+          "hash": "552ef40c26dad330a8a313b5189f5d49efb1731731e0ff0ed20b4818731d23dc",
+          "bytes": 4665,
+          "writes": 1
+        },
+        {
+          "outcome": "submitted",
+          "route": "QPDL",
+          "hash": "b3c9b1a7f2dbd7327e35b14df2bd55f4bf7b0c350813ba414586158b539b6e7b",
+          "bytes": 3742,
+          "writes": 1
+        },
+        {
+          "outcome": "submitted",
+          "route": "QPDL",
+          "hash": "cf553969a8b3dd6dc6da6a3885b2ee329900922200f6cfad60c1b57cec005855",
+          "bytes": 3800,
+          "writes": 1
+        },
+        {
+          "outcome": "submitted",
+          "route": "QPDL",
+          "hash": "1332ffdd1ae312006917226ff2de3c2385203b0c1a8987e172e047952efb8492",
+          "bytes": 51123,
+          "writes": 7
+        },
+        {
+          "outcome": "submitted",
+          "route": "QPDL",
+          "hash": "894e462eb535eb39fde3ddc51c835ee18c7d508dce622b6368b22ed7bea40441",
+          "bytes": 51123,
+          "writes": 7
+        },
+        {
+          "outcome": "submitted",
+          "route": "PCL",
+          "hash": "bd7a38a2e30c585513f49f3fba136452cac200fcf950126d2478cf841cdee74f",
+          "bytes": 1001808,
+          "writes": 123
+        },
+        {
+          "outcome": "submitted",
+          "route": "POSTSCRIPT",
+          "hash": "1db1084fe1463a8035e1dcd75ea4a35def2d62c631121679cdec2ff2bc578273",
+          "bytes": 2028878,
+          "writes": 248
+        }
+      ]
+    },
+    "full-label-narrow-marked": {
+      "results": [
+        {
+          "outcome": "submitted",
+          "route": "PTOUCH",
+          "hash": "f98c8ccd3aa1a543c3ab4aa836d58c3e5d53e1045b6c848d8b6dab3d80550ea0",
+          "bytes": 3586,
+          "writes": 1
+        },
+        {
+          "outcome": "submitted",
+          "route": "PTOUCH",
+          "hash": "bf16fa74f3c9af94efc72c3e1d142d39c5ec9a451f9b234cb241ef60c46c42ca",
+          "bytes": 3586,
+          "writes": 1
+        },
+        {
+          "outcome": "submitted",
+          "route": "PTOUCH",
+          "hash": "1ad501b72c2f083dedbaabf6fdcc976b14f20070019b07bfaf7ac1d0fb42c818",
+          "bytes": 3184,
+          "writes": 1
+        },
+        {
+          "outcome": "submitted",
+          "route": "PTOUCH",
+          "hash": "b8912f1f5ebd636d3d56cc22fa0bd614daf671887f80b93cdd4df3b3452754b2",
+          "bytes": 1437,
+          "writes": 1
+        }
+      ]
+    },
+    "full-label-ql-marked": {
+      "results": [
+        {
+          "outcome": "submitted",
+          "route": "PTOUCH",
+          "hash": "01057fb8a7ee36f3f9692b97ab11d9ddd6e0cbdbcfd5555032736e60e66c0194",
+          "bytes": 48836,
+          "writes": 6
+        },
+        {
+          "outcome": "submitted",
+          "route": "PTOUCH",
+          "hash": "8a226c5934932b6ce1c76cc26dbc77063c59fd3f462364512164c77faba37d2e",
+          "bytes": 48840,
+          "writes": 6
+        }
+      ]
+    },
+    "full-label-standard-marked": {
+      "results": [
+        {
+          "outcome": "submitted",
+          "route": "PTOUCH",
+          "hash": "8c10bb11ca2aa3242c718c2513ee47857e7bcac106dc4a822619f8a15bccf002",
+          "bytes": 2893,
+          "writes": 1
+        },
+        {
+          "outcome": "submitted",
+          "route": "PTOUCH",
+          "hash": "2b9a753af3dd3ae1345d5fd1f14be9eeef0e40884e873f1e8ebe9f45483de3cd",
+          "bytes": 3235,
+          "writes": 1
+        },
+        {
+          "outcome": "submitted",
+          "route": "PTOUCH",
+          "hash": "031818e455237b44b4ea0e0a35acdc144a8240f7dab203c1626c7df98ab1ba4a",
+          "bytes": 3235,
+          "writes": 1
+        }
+      ]
+    },
+    "full-label-wide-marked": {
+      "results": [
+        {
+          "outcome": "submitted",
+          "route": "PTOUCH",
+          "hash": "4e22c22301e0982cfe5386409456984ba117bd33ddfb43c8ee3c65f16d7ef8f3",
+          "bytes": 7663,
+          "writes": 1
+        },
+        {
+          "outcome": "submitted",
+          "route": "PTOUCH",
+          "hash": "7ce9aba2272b414698042d2cc7b5ecab6481f79943e80b2be882025ac42998c8",
+          "bytes": 2406,
+          "writes": 1
+        }
+      ]
+    },
+    "full-letter-marked": {
+      "results": [
+        {
+          "outcome": "submitted",
+          "route": "ESCPR",
+          "hash": "b13bed7fc3b44e0c0c636e0a504cdaa2c88ea2d198d577aa408f63ad479bd0a3",
+          "bytes": 467311,
+          "writes": 58
+        }
+      ]
+    },
+    "full-photo-4x6-marked": {
+      "results": [
+        {
+          "outcome": "submitted",
+          "route": "ESCPR",
+          "hash": "f59d5492effc031b4f6dcbb8be50ca6543a67ef6e125608bc838d57d708eda66",
+          "bytes": 175564,
+          "writes": 22
+        },
+        {
+          "outcome": "submitted",
+          "route": "ESCPR",
+          "hash": "1022249788ba84e406159c1948c70631b8b6a79adf9dcea9af823f6a70e11c06",
+          "bytes": 175564,
+          "writes": 22
+        },
+        {
+          "outcome": "submitted",
+          "route": "PCL3GUI6",
+          "hash": "6906ee82bc04420f71c5e6cab9bcf60186c63ab460d9dd8017d9c885aabff252",
+          "bytes": 563021,
+          "writes": 69
+        }
+      ]
+    },
+    "full-photo-small-marked": {
+      "results": [
+        {
+          "outcome": "submitted",
+          "route": "ESCPR",
+          "hash": "1da82a6d544c1a3fb56d148393288e70d0f87e55ffe28dbde4b685d8ac102d60",
+          "bytes": 141989,
+          "writes": 18
+        },
+        {
+          "outcome": "submitted",
+          "route": "ESCPR",
+          "hash": "5c6525f36d7fe9948a938019028a8b28e1a2e625862c9ab9cec0b53da2357dd5",
+          "bytes": 141989,
+          "writes": 18
+        },
+        {
+          "outcome": "submitted",
+          "route": "ESCPR",
+          "hash": "cff5791e4cbf7fdff8690190b636f37f3c74180601d9d971e94e41015802fefe",
+          "bytes": 166393,
+          "writes": 21
+        },
+        {
+          "outcome": "submitted",
+          "route": "ESCPR",
+          "hash": "878136381f3ef81358ec317fa017f3b8e85febe32910b0f00c58d1ea32b5453b",
+          "bytes": 141989,
+          "writes": 18
+        }
+      ]
+    },
+    "marks-ps": {
+      "results": [
+        {
+          "outcome": "submitted",
+          "route": "POSTSCRIPT",
+          "hash": "2882159693e9fc09be6c78c1c85abe879f6dd332e579f7f22c3680dc046b7ccb",
+          "bytes": 3350193,
+          "writes": 409
+        },
+        {
+          "outcome": "submitted",
+          "route": "POSTSCRIPT",
+          "hash": "2857a1f248b97b2c464cbc09838eb2e9c3354b09b2075027f9e8034ee4f0361c",
+          "bytes": 1146301,
+          "writes": 140
+        }
+      ]
+    },
+    "marks-pcl": {
+      "results": [
+        {
+          "outcome": "submitted",
+          "route": "PCL",
+          "hash": "6f1fde13a2f129c964d284d3a3725fcae67e916397183233a9109b769ad2c1f2",
+          "bytes": 4006953,
+          "writes": 490
+        },
+        {
+          "outcome": "submitted",
+          "route": "PCL5",
+          "hash": "e39cbf47ff529e7507b9dd267967273b4e290b50ffbac5420f43c2562a58b2c5",
+          "bytes": 3891308,
+          "writes": 476
+        }
+      ]
+    },
+    "technical2": {
+      "cancel_zero_writes": true,
+      "peak_kib_35_repeat_base34": [
+        450514,
+        454154,
+        452304
+      ],
+      "different_from_21": true,
+      "job": "8f9357a82165a6496f9ed68d02a9b4e976308fded8a69b417411228833cba421"
+    },
+    "android-saf": {
+      "cancel_zero_writes": true,
+      "job": "567a156032227098928ffa828adfad95eeebe945631ee2874c72ea2e45eb2941"
+    },
+    "pdf-header": {
+      "cancel_zero_writes": true,
+      "job": "f51c37e32da709f48bd6f5d2c0ee3cbfaf789f21561c831f6c4d657ad9a0692f"
+    },
+    "annotation-appearance": {
+      "cancel_zero_writes": true,
+      "job": "fb57d18bb6e5ea135df6d5e4f36e91f0d5ca494206f6a9b8c6b2404a7321ffe7"
+    },
+    "optional-content": {
+      "cancel_zero_writes": true,
+      "job": "4b34417e747cf4f763cbe4610e1b38d4a7a8e918b87ca05492dc04e275b40ba0"
+    },
+    "pcl-letter": {
+      "results": [
+        {
+          "outcome": "submitted",
+          "route": "PCL",
+          "hash": "2151ff8ff2d4e30a5e596a40666b0f72c29c4ddcf981635a41159fd50afe95d4",
+          "bytes": 967207,
+          "writes": 119
+        },
+        {
+          "outcome": "submitted",
+          "route": "PCL5",
+          "hash": "183f9c8640672ab2d5404d964a54e59d331016539f8e4629f0720dd67b5f034b",
+          "bytes": 945429,
+          "writes": 116
+        }
+      ]
+    },
+    "ps-letter": {
+      "results": [
+        {
+          "outcome": "submitted",
+          "route": "POSTSCRIPT",
+          "hash": "3f740817a074faee40b9fdd5746c22f461de059f78202c5d62abcc47ef2508a6",
+          "bytes": 1956404,
+          "writes": 239
+        },
+        {
+          "outcome": "submitted",
+          "route": "POSTSCRIPT",
+          "hash": "964232f61d439be9a1571d79f9f8d26b818c3a5f0a24b45e9de1ab03194182fe",
+          "bytes": 713558,
+          "writes": 88
+        }
+      ]
+    },
+    "pcl-mixed": {
+      "results": [
+        {
+          "outcome": "submitted",
+          "route": "PCL",
+          "hash": "567a156032227098928ffa828adfad95eeebe945631ee2874c72ea2e45eb2941",
+          "bytes": 1968922,
+          "writes": 241
+        },
+        {
+          "outcome": "submitted",
+          "route": "PCL5",
+          "hash": "5be3bd1c85e21f4dbddff96d0340f0befc2887f9d996b70938607b4fdf61f9c5",
+          "bytes": 1918255,
+          "writes": 235
+        }
+      ]
+    },
+    "ps-mixed": {
+      "results": [
+        {
+          "outcome": "submitted",
+          "route": "POSTSCRIPT",
+          "hash": "eaf05df8d043e1aa5312c9be0239504338b1f794e52c61e638a1791cd3ba3060",
+          "bytes": 3932011,
+          "writes": 480
+        },
+        {
+          "outcome": "submitted",
+          "route": "POSTSCRIPT",
+          "hash": "ee94698417ddd50aef2d4fd2495c1db50c11440d2969e00e6b5d9c18adcdf7a6",
+          "bytes": 1438581,
+          "writes": 176
+        }
+      ]
+    },
+    "brother-xl-mixed": {
+      "results": [
+        {
+          "outcome": "submitted",
+          "route": "PCLXL",
+          "hash": "b2753f538c20ff7edb34d2fedeea1ca95e3806e76ba99a14b5a9209a07834a54",
+          "bytes": 1851213,
+          "writes": 226
+        }
+      ]
+    },
+    "usb-native-pdf": {
+      "results": [
+        {
+          "outcome": "submitted",
+          "route": "PDF",
+          "hash": "894783cfcda5f3c156b6f9aa149023eb96ba03d6be29050def925887b2d9e34a",
+          "bytes": 57675,
+          "writes": 8
+        }
+      ]
+    },
+    "ipp-pdf": {
+      "results": [
+        {
+          "outcome": "submitted",
+          "route": "application/pdf",
+          "hash": "5da7b263eeedd1dd0d615d01ce45e035769e465a0954008205fff59dbbc7c424",
+          "bytes": 58123,
+          "writes": 25
+        }
+      ]
+    },
+    "ipp-pwg": {
+      "results": [
+        {
+          "outcome": "submitted",
+          "route": "image/pwg-raster",
+          "hash": "071b738749d0796377d5e4bbfc3b90921d160f76d8869d835a87740d3834ee41",
+          "bytes": 205525,
+          "writes": 79
+        }
+      ]
+    },
+    "ipp-jpeg": {
+      "results": [
+        {
+          "outcome": "submitted",
+          "route": "image/jpeg",
+          "hash": "2c604825eca4b7573ac68f9c45966ec7f9591efbe5e5dc40e0acd507138bdf5b",
+          "bytes": 153098,
+          "writes": 59
+        }
+      ]
+    },
+    "ipp-urf-rgb": {
+      "results": [
+        {
+          "outcome": "submitted",
+          "route": "image/urf",
+          "hash": "a327cb16875a9cd9c01d46302e44fce0e2a191a43d2eec9244aa6625630e79a5",
+          "bytes": 485779,
+          "writes": 181
+        }
+      ]
+    },
+    "public-document-letter": {
+      "results": [
+        {
+          "outcome": "submitted",
+          "route": "PDF",
+          "hash": "13e32b5f7d67c34476c5793f8bcb4b47d5f40d3e19c1636f1e7aaa6206cf3f95",
+          "bytes": 488245,
+          "writes": 60
+        }
+      ]
+    },
+    "public-annots": {
+      "results": [
+        {
+          "outcome": "submitted",
+          "route": "PDF",
+          "hash": "6037b7375a67f3b9b3d067f01b078159be5a173c6646cc19c3aa3359a9b1cfd3",
+          "bytes": 393314,
+          "writes": 49
+        }
+      ]
+    },
+    "pressure-12pages": {
+      "results": [
+        {
+          "outcome": "submitted",
+          "route": "PCL",
+          "hash": "38d09f1f68094e08e7e1098b35792af8fa84f44895a8eeaf703e26e151d020f0",
+          "bytes": 11605461,
+          "writes": 1417,
+          "pages": 12
+        },
+        {
+          "outcome": "submitted",
+          "route": "POSTSCRIPT",
+          "hash": "4d872e8dd415f4593eaa7046a6bfa535f386bd7fb3be14d7d5a8a36a5e913621",
+          "bytes": 147434425,
+          "writes": 17998,
+          "pages": 12
+        }
+      ]
+    },
+    "pressure-dense-rgb": {
+      "results": [
+        {
+          "outcome": "submitted",
+          "route": "PCL",
+          "hash": "9a221caaaf33d0fb07972e5dd3c15915fc0a6f491124689fc89a12ba116085c9",
+          "bytes": 1001808,
+          "writes": 123,
+          "pages": 1
+        },
+        {
+          "outcome": "submitted",
+          "route": "POSTSCRIPT",
+          "hash": "0be49f500c4a11f4c6c2bbf2dbdaa3d7fb142792edb14c0ed5e664e1fef60725",
+          "bytes": 45365069,
+          "writes": 5538,
+          "pages": 1
+        }
+      ]
+    }
+  },
+  "checks": {
+    "submitted": 108,
+    "ipp_payloads": 14,
+    "pdf_identical": 7,
+    "same_payload": 108,
+    "cancel": 8,
+    "picker_output_matches": 6,
+    "pdf_reject": 2,
+    "control_checks": 4,
+    "expected_usb_failure": 1,
+    "unmatched": 1,
+    "marked": 68
+  },
+  "shares": {
+    "share-view": "eb4619d99a121b8c3920c3456070d029a8d859355305826b9140b0ed66d0e3dc",
+    "share-send": "eb4619d99a121b8c3920c3456070d029a8d859355305826b9140b0ed66d0e3dc",
+    "share-relay": "eb4619d99a121b8c3920c3456070d029a8d859355305826b9140b0ed66d0e3dc",
+    "share-no-grant": {
+      "bytes": 0,
+      "writes": 0,
+      "requests": 1,
+      "reads": 1,
+      "claims": 1,
+      "releases": 1,
+      "closes": 1,
+      "failed": false,
+      "open": false
+    }
+  },
+  "comparison_apk_sha256": "04a6c30622066e8193c34a6904add9821c4c8ab1e7fd27f691fdf9a0ee131d53"
+}

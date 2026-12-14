@@ -1,0 +1,25 @@
+batch,index,model,route,outcome,bytes,writes,sha256
+details-urf,1,HP Laser MFP 111nw,image/urf,submitted,276957,104,fa658d3d8063409b937d5c2fd7d8c447914ff59c23b5e01d0e86534e7ad01853
+details-pcl,1,HP LaserJet Pro M329,PCL,submitted,1001808,123,da7640073cae86b8e439e955d82147cade9b352f99401120f96627303e0e7f66
+details-color,1,HP ColorLaserJet M153-M154,POSTSCRIPT,submitted,1741510,213,a34e3a6dfb093bf4a9604e2e64497e1ae5bdcd805dc6d29e05a88735b1cafd0a
+pcl-a4,1,HP LaserJet Pro M329,PCL,submitted,1001808,123,0aa52bd6e471afe8bea5556fd5f4ab974a42ad0e3c3a53ad943f311f927d7b69
+pcl-a4,2,RICOH SP 2300L,PCL5,submitted,972830,119,5a9d00fb4cca2f213b7a2256efc36f1f70d8b70ab3a67f88f52c4f467d40a852
+ps-a4,1,HP ColorLaserJet M153-M154,POSTSCRIPT,submitted,1975672,242,1790fe22863b3fb8ed04cf44ceab656c9488b292b0c653720464b0890c6ae277
+ps-a4,2,Xerox Phaser 2135,POSTSCRIPT,submitted,725088,89,80c47c219b35ee8f40a8eee6c4977a5c2a0f9a50b60605c112b2d239a70caf3b
+usb-failure-retry,1,HP LaserJet Pro M329,PCL,expected_usb_failure,8192,2,
+usb-failure-retry,2,HP LaserJet Pro M329,PCL,submitted,1001808,123,0aa52bd6e471afe8bea5556fd5f4ab974a42ad0e3c3a53ad943f311f927d7b69
+usb-failure-retry,3,Brother DCP-7030,UNKNOWN,unmatched,0,0,
+pcl-letter,1,HP LaserJet Pro M329,PCL,submitted,967207,119,2151ff8ff2d4e30a5e596a40666b0f72c29c4ddcf981635a41159fd50afe95d4
+pcl-letter,2,RICOH SP 2300L,PCL5,submitted,945429,116,183f9c8640672ab2d5404d964a54e59d331016539f8e4629f0720dd67b5f034b
+ps-letter,1,HP ColorLaserJet M153-M154,POSTSCRIPT,submitted,1956404,239,3f740817a074faee40b9fdd5746c22f461de059f78202c5d62abcc47ef2508a6
+ps-letter,2,Xerox Phaser 2135,POSTSCRIPT,submitted,713558,88,964232f61d439be9a1571d79f9f8d26b818c3a5f0a24b45e9de1ab03194182fe
+pcl-mixed,1,HP LaserJet Pro M329,PCL,submitted,1968922,241,567a156032227098928ffa828adfad95eeebe945631ee2874c72ea2e45eb2941
+pcl-mixed,2,RICOH SP 2300L,PCL5,submitted,1918255,235,5be3bd1c85e21f4dbddff96d0340f0befc2887f9d996b70938607b4fdf61f9c5
+ps-mixed,1,HP ColorLaserJet M153-M154,POSTSCRIPT,submitted,3932011,480,eaf05df8d043e1aa5312c9be0239504338b1f794e52c61e638a1791cd3ba3060
+ps-mixed,2,Xerox Phaser 2135,POSTSCRIPT,submitted,1438581,176,ee94698417ddd50aef2d4fd2495c1db50c11440d2969e00e6b5d9c18adcdf7a6
+brother-xl-mixed,1,Brother HL-5040 series,PCLXL,submitted,1851213,226,b2753f538c20ff7edb34d2fedeea1ca95e3806e76ba99a14b5a9209a07834a54
+usb-native-pdf,1,PrintLab QA PDF fixture,PDF,submitted,57675,8,894783cfcda5f3c156b6f9aa149023eb96ba03d6be29050def925887b2d9e34a
+ipp-pdf,1,PrintLab QA IPP ipp-pdf,application/pdf,submitted,58123,25,5da7b263eeedd1dd0d615d01ce45e035769e465a0954008205fff59dbbc7c424
+ipp-pwg,1,PrintLab QA IPP ipp-pwg,image/pwg-raster,submitted,205525,79,071b738749d0796377d5e4bbfc3b90921d160f76d8869d835a87740d3834ee41
+ipp-jpeg,1,PrintLab QA IPP ipp-jpeg,image/jpeg,submitted,153098,59,2c604825eca4b7573ac68f9c45966ec7f9591efbe5e5dc40e0acd507138bdf5b
+ipp-urf-rgb,1,PrintLab QA IPP ipp-urf-rgb,image/urf,submitted,485779,181,a327cb16875a9cd9c01d46302e44fce0e2a191a43d2eec9244aa6625630e79a5

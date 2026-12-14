@@ -58,7 +58,7 @@ final class UsbPdfPreviewConnection implements ServiceConnection {
     private boolean receive(Message message) {
         UsbPdfPreview pdf = UsbPdfPreview.decode(message.getData());
         if (bound) { close(); result.delivered(pdf); }
-        else if (pdf != null) pdf.file.delete();
+        else if (pdf != null) pdf.delete();
         return true;
     }
 }

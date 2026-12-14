@@ -12,6 +12,7 @@ import java.io.IOException;
 import java.io.OutputStream;
 import java.nio.charset.StandardCharsets;
 import java.util.Arrays;
+import org.localprint.driver.pcl.PclRenderer.RowHalftone;
 
 /** Two-bit black raster in a model's plain A4 or Letter mode. */
 final class Escp2PlainDocument {
@@ -183,40 +184,33 @@ final class Escp2PlainDocument {
         boolean relativeLeft = profile.topTicks != 0 || profile == Escp2PlainProfile.CX5400;
         int left = relativeLeft ? 0 : (int)(MARGIN * HORIZONTAL_DOTS_PER_POINT);
         byte[] dots = new byte[bandRows * stride];
-        int[] pixels = new int[width * bandRows];
-        Bitmap bitmap = Bitmap.createBitmap(width, bandRows, Bitmap.Config.ARGB_8888);
+        // At 90 dpi, fine horizontal marks can cover less than one raster row.
+        RowHalftone halftone = profile.verticalDpi == 90
+                ? new RowHalftone(width, 128, 16)
+                : new RowHalftone(width, 128);
+        Bitmap bitmap = Bitmap.createBitmap(width, bandRows + 2 * RowHalftone.OVERLAP, Bitmap.Config.ARGB_8888);
         Matrix placement = new Matrix();
         boolean ink = false;
         try {
             for (int band = 0; band < bottom; band += bandRows) {
                 bitmap.eraseColor(Color.WHITE);
                 placement.setScale(scaleX, scaleY);
-                placement.postTranslate(x, y - band);
+                placement.postTranslate(x, y - band + RowHalftone.OVERLAP);
                 page.render(bitmap, null, placement, PdfRenderer.Page.RENDER_MODE_FOR_PRINT);
-                bitmap.getPixels(pixels, 0, width, 0, 0, width, bandRows);
                 Arrays.fill(dots, (byte)0);
-                if (!rasterize(pixels, width, stride, Math.min(bandRows, bottom - band), dots, pxBlack ? 2 : 3)) continue;
+                halftone.start(bitmap, RowHalftone.OVERLAP, band, bottom);
+                boolean hasDots = false;
+                int density = pxBlack ? 2 : 3;
+                for (int line = 0; line < Math.min(bandRows, bottom - band); line++) {
+                    hasDots |= halftone.pack(dots, line * stride, density);
+                }
+                if (!hasDots) continue;
                 int position = band * profile.positionDpi / profile.verticalDpi;
                 writeBand(job, position - previousPosition, left, stride, bandRows, dots, pxBlack);
                 previousPosition = position;
                 ink = true;
             }
         } finally { bitmap.recycle(); }
-        return ink;
-    }
-
-    private static boolean rasterize(int[] pixels, int width, int stride, int rows, byte[] dots, int density) {
-        boolean ink = false;
-        for (int y = 0; y < rows; y++) {
-            for (int x = 0; x < width; x++) {
-                int color = pixels[y * width + x];
-                int luminance = 77 * Color.red(color) + 150 * Color.green(color) + 29 * Color.blue(color);
-                if (luminance < 128 * 256) {
-                    dots[y * stride + x / 4] |= density << (6 - 2 * (x % 4));
-                    ink = true;
-                }
-            }
-        }
         return ink;
     }
 

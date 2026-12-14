@@ -1,0 +1,291 @@
+[
+  {
+    "brand": "EPSON",
+    "model": "EPSON PictureMate 500",
+    "model_key": "picturemate 500",
+    "expected": "ESCPR",
+    "device_id": "MFG:EPSON;MDL:PictureMate 500;CMD:ESCPL2,BDC,D4,D4PX,ESCPR2;",
+    "vid": 4617,
+    "pid": 20779,
+    "cases": [
+      "foomatic/Epson-PictureMate_500.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 271,
+    "probe_route": "ESCPR",
+    "probe_media": "photo-4x6",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "EPSON",
+    "model": "EPSON PictureMate Deluxe",
+    "model_key": "picturemate deluxe",
+    "expected": "ESCPR",
+    "device_id": "MFG:EPSON;MDL:PictureMate Deluxe;CMD:ESCPL2,BDC,D4,D4PX,ESCPR2;",
+    "vid": 4617,
+    "pid": 20780,
+    "cases": [
+      "foomatic/Epson-PictureMate_Deluxe.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 272,
+    "probe_route": "ESCPR",
+    "probe_media": "photo-4x6",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "EPSON",
+    "model": "EPSON PictureMate Express",
+    "model_key": "picturemate express",
+    "expected": "ESCPR",
+    "device_id": "MFG:EPSON;MDL:PictureMate Express;CMD:ESCPL2,BDC,D4,D4PX,ESCPR2;",
+    "vid": 4617,
+    "pid": 20781,
+    "cases": [
+      "foomatic/Epson-PictureMate_Express.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 273,
+    "probe_route": "ESCPR",
+    "probe_media": "photo-4x6",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "EPSON",
+    "model": "EPSON PictureMate PM 200",
+    "model_key": "picturemate pm 200",
+    "expected": "ESCPR",
+    "device_id": "MFG:EPSON;MDL:PictureMate PM 200;CMD:ESCPL2,BDC,D4,D4PX,ESCPR2;",
+    "vid": 4617,
+    "pid": 20782,
+    "cases": [
+      "foomatic/Epson-PictureMate_PM_200.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 274,
+    "probe_route": "ESCPR",
+    "probe_media": "photo-4x6",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "EPSON",
+    "model": "EPSON PictureMate PM 210",
+    "model_key": "picturemate pm 210",
+    "expected": "ESCPR",
+    "device_id": "MFG:EPSON;MDL:PictureMate PM 210;CMD:ESCPL2,BDC,D4,D4PX,ESCPR2;",
+    "vid": 4617,
+    "pid": 20783,
+    "cases": [
+      "foomatic/Epson-PictureMate_PM_210.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 275,
+    "probe_route": "ESCPR",
+    "probe_media": "photo-4x6",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "EPSON",
+    "model": "EPSON PictureMate PM 215",
+    "model_key": "picturemate pm 215",
+    "expected": "ESCPR",
+    "device_id": "MFG:EPSON;MDL:PictureMate PM 215;CMD:ESCPL2,BDC,D4,D4PX,ESCPR2;",
+    "vid": 4617,
+    "pid": 20784,
+    "cases": [
+      "foomatic/Epson-PictureMate_PM_215.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 276,
+    "probe_route": "ESCPR",
+    "probe_media": "photo-4x6",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "EPSON",
+    "model": "EPSON PictureMate PM 225",
+    "model_key": "picturemate pm 225",
+    "expected": "ESCPR",
+    "device_id": "MFG:EPSON;MDL:PictureMate PM 225;CMD:ESCPL2,BDC,D4,D4PX,ESCPR2;",
+    "vid": 4617,
+    "pid": 20785,
+    "cases": [
+      "foomatic/Epson-PictureMate_PM_225.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 277,
+    "probe_route": "ESCPR",
+    "probe_media": "photo-4x6",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "EPSON",
+    "model": "EPSON PictureMate PM 235",
+    "model_key": "picturemate pm 235",
+    "expected": "ESCPR",
+    "device_id": "MFG:EPSON;MDL:PictureMate PM 235;CMD:ESCPL2,BDC,D4,D4PX,ESCPR2;",
+    "vid": 4617,
+    "pid": 20786,
+    "cases": [
+      "foomatic/Epson-PictureMate_PM_235.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 278,
+    "probe_route": "ESCPR",
+    "probe_media": "photo-4x6",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "EPSON",
+    "model": "EPSON PictureMate PM 240",
+    "model_key": "picturemate pm 240",
+    "expected": "ESCPR",
+    "device_id": "MFG:EPSON;MDL:PictureMate PM 240;CMD:ESCPL2,BDC,D4,D4PX,ESCPR2;",
+    "vid": 4617,
+    "pid": 20787,
+    "cases": [
+      "foomatic/Epson-PictureMate_PM_240.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 279,
+    "probe_route": "ESCPR",
+    "probe_media": "photo-4x6",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "EPSON",
+    "model": "EPSON PictureMate PM 250",
+    "model_key": "picturemate pm 250",
+    "expected": "ESCPR",
+    "device_id": "MFG:EPSON;MDL:PictureMate PM 250;CMD:ESCPL2,BDC,D4,D4PX,ESCPR2;",
+    "vid": 4617,
+    "pid": 20789,
+    "cases": [
+      "foomatic/Epson-PictureMate_PM_250.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 281,
+    "probe_route": "ESCPR",
+    "probe_media": "photo-4x6",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "EPSON",
+    "model": "EPSON PictureMate PM 260",
+    "model_key": "picturemate pm 260",
+    "expected": "ESCPR",
+    "device_id": "MFG:EPSON;MDL:PictureMate PM 260;CMD:ESCPL2,BDC,D4,D4PX,ESCPR2;",
+    "vid": 4617,
+    "pid": 20790,
+    "cases": [
+      "foomatic/Epson-PictureMate_PM_260.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 282,
+    "probe_route": "ESCPR",
+    "probe_media": "photo-4x6",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "EPSON",
+    "model": "EPSON PictureMate PM 270",
+    "model_key": "picturemate pm 270",
+    "expected": "ESCPR",
+    "device_id": "MFG:EPSON;MDL:PictureMate PM 270;CMD:ESCPL2,BDC,D4,D4PX,ESCPR2;",
+    "vid": 4617,
+    "pid": 20791,
+    "cases": [
+      "foomatic/Epson-PictureMate_PM_270.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 283,
+    "probe_route": "ESCPR",
+    "probe_media": "photo-4x6",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "EPSON",
+    "model": "EPSON PictureMate PM 280",
+    "model_key": "picturemate pm 280",
+    "expected": "ESCPR",
+    "device_id": "MFG:EPSON;MDL:PictureMate PM 280;CMD:ESCPL2,BDC,D4,D4PX,ESCPR2;",
+    "vid": 4617,
+    "pid": 20792,
+    "cases": [
+      "foomatic/Epson-PictureMate_PM_280.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 284,
+    "probe_route": "ESCPR",
+    "probe_media": "photo-4x6",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "EPSON",
+    "model": "EPSON PictureMate PM 290",
+    "model_key": "picturemate pm 290",
+    "expected": "ESCPR",
+    "device_id": "MFG:EPSON;MDL:PictureMate PM 290;CMD:ESCPL2,BDC,D4,D4PX,ESCPR2;",
+    "vid": 4617,
+    "pid": 20793,
+    "cases": [
+      "foomatic/Epson-PictureMate_PM_290.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 285,
+    "probe_route": "ESCPR",
+    "probe_media": "photo-4x6",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "EPSON",
+    "model": "EPSON PictureMate PM 300",
+    "model_key": "picturemate pm 300",
+    "expected": "ESCPR",
+    "device_id": "MFG:EPSON;MDL:PictureMate PM 300;CMD:ESCPL2,BDC,D4,D4PX,ESCPR2;",
+    "vid": 4617,
+    "pid": 20794,
+    "cases": [
+      "foomatic/Epson-PictureMate_PM_300.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 286,
+    "probe_route": "ESCPR",
+    "probe_media": "photo-4x6",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "EPSON",
+    "model": "EPSON PictureMate PM 310",
+    "model_key": "picturemate pm 310",
+    "expected": "ESCPR",
+    "device_id": "MFG:EPSON;MDL:PictureMate PM 310;CMD:ESCPL2,BDC,D4,D4PX,ESCPR2;",
+    "vid": 4617,
+    "pid": 20795,
+    "cases": [
+      "foomatic/Epson-PictureMate_PM_310.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 287,
+    "probe_route": "ESCPR",
+    "probe_media": "photo-4x6",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "HP",
+    "model": "HP PHOTOSMART 100",
+    "model_key": "photosmart 100",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:HP;MDL:PHOTOSMART 100;CMD:MLC,PCL,PML,BIDI-ECP,ECP18,DW-PCL;",
+    "vid": 4617,
+    "pid": 20804,
+    "cases": [
+      "foomatic/HP-PhotoSmart_P100.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 946,
+    "probe_route": "PCL3GUI6",
+    "probe_media": "photo-4x6",
+    "probe_mode": "model-default"
+  }
+]

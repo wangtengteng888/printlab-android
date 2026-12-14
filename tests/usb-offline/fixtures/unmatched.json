@@ -1,0 +1,557 @@
+[
+  {
+    "brand": "BROTHER",
+    "model": "Brother DCP-7030",
+    "model_key": "dcp-7030",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:Brother;MDL:DCP-7030;CMD:PJL,HBP;",
+    "vid": 4617,
+    "pid": 20769,
+    "cases": [
+      "foomatic/Brother-DCP-7030.xml"
+    ],
+    "want": "unmatched"
+  },
+  {
+    "brand": "BROTHER",
+    "model": "Brother DCP-7065DN",
+    "model_key": "dcp-7065dn",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:Brother;MDL:DCP-7065DN;CMD:PJL,HBP;",
+    "vid": 4617,
+    "pid": 20776,
+    "cases": [
+      "foomatic/Brother-DCP-7065DN.xml"
+    ],
+    "want": "unmatched"
+  },
+  {
+    "brand": "BROTHER",
+    "model": "Brother HL-2030 series",
+    "model_key": "hl-2030 series",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:Brother;MDL:HL-2030 series;CMD:PJL,HBP;",
+    "vid": 4617,
+    "pid": 20777,
+    "cases": [
+      "foomatic/Brother-HL-2030.xml",
+      "foomatic/Brother-HL-2035.xml"
+    ],
+    "want": "unmatched"
+  },
+  {
+    "brand": "CANON",
+    "model": "Canon i450",
+    "model_key": "i450",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:Canon;MDL:i450;CMD:BJL,BJRaster3,BSCC,TXT01;",
+    "vid": 4617,
+    "pid": 20800,
+    "cases": [
+      "foomatic/Canon-i450.xml"
+    ],
+    "want": "unmatched"
+  },
+  {
+    "brand": "Other",
+    "model": "Dell Color Laser 3010cn",
+    "model_key": "color laser 3010cn",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:Dell;MDL:Color Laser 3010cn;CMD:PJL,RASTER,DOWNLOAD,DPL;",
+    "vid": 4617,
+    "pid": 20802,
+    "cases": [
+      "foomatic/Dell-3010cn.xml"
+    ],
+    "want": "unmatched"
+  },
+  {
+    "brand": "EPSON",
+    "model": "EPSON K100",
+    "model_key": "k100",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:EPSON;MDL:K100;CMD:ESCPL2,BDC,D4,D4PX;",
+    "vid": 4617,
+    "pid": 20880,
+    "cases": [
+      "foomatic/Epson-K100_Series.xml"
+    ],
+    "want": "unmatched"
+  },
+  {
+    "brand": "EPSON",
+    "model": "Epson ME 340",
+    "model_key": "me 340",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:EPSON;MDL:Epson ME 340;CMD:ESCPL2,BDC,D4,D4PX;",
+    "vid": 4617,
+    "pid": 20792,
+    "cases": [
+      "foomatic/Epson-ME_340_Series.xml"
+    ],
+    "want": "unmatched"
+  },
+  {
+    "brand": "EPSON",
+    "model": "Epson Stylus NX130",
+    "model_key": "stylus nx130",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:EPSON;MDL:Epson Stylus NX130;CMD:ESCPL2,BDC,D4,D4PX;",
+    "vid": 4617,
+    "pid": 20809,
+    "cases": [
+      "foomatic/Epson-NX130_Series.xml"
+    ],
+    "want": "unmatched"
+  },
+  {
+    "brand": "EPSON",
+    "model": "EPSON PX-403A",
+    "model_key": "px-403a",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:EPSON;MDL:PX-403A;CMD:ESCPL2,BDC,D4,D4PX;",
+    "vid": 4617,
+    "pid": 20894,
+    "cases": [
+      "foomatic/Epson-PX_403A.xml"
+    ],
+    "want": "unmatched"
+  },
+  {
+    "brand": "EPSON",
+    "model": "EPSON PX-K100",
+    "model_key": "px-k100",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:EPSON;MDL:PX-K100;CMD:ESCPL2,BDC,D4,D4PX;",
+    "vid": 4617,
+    "pid": 20778,
+    "cases": [
+      "foomatic/Epson-PX_K100.xml"
+    ],
+    "want": "unmatched"
+  },
+  {
+    "brand": "EPSON",
+    "model": "EPSON Stylus COLOR 480SXU",
+    "model_key": "stylus color 480sxu",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:EPSON;MDL:Stylus COLOR 480SXU;CMD:ESCPL2,BDC,D4;",
+    "vid": 4617,
+    "pid": 20827,
+    "cases": [
+      "foomatic/Epson-Stylus_Color_480.xml"
+    ],
+    "want": "unmatched"
+  },
+  {
+    "brand": "EPSON",
+    "model": "EPSON WorkForce T42WD",
+    "model_key": "workforce t42wd",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:EPSON;MDL:WorkForce T42WD;CMD:ESCPL2,BDC,D4,D4PX;",
+    "vid": 4617,
+    "pid": 20797,
+    "cases": [
+      "foomatic/Epson-T42WD_Series.xml"
+    ],
+    "want": "unmatched"
+  },
+  {
+    "brand": "EPSON",
+    "model": "Epson WF 7012",
+    "model_key": "wf 7012",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:EPSON;CMD:ESCPL2,BDC,D4,D4PX;",
+    "vid": 4617,
+    "pid": 20843,
+    "cases": [
+      "foomatic/Epson-WF-7012.xml"
+    ],
+    "want": "unmatched"
+  },
+  {
+    "brand": "HP",
+    "model": "Hewlett-Packard HP Color_LaserJet_1500",
+    "model_key": "hp color_laserjet_1500",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:Hewlett-Packard;CMD:OAKRAS;",
+    "vid": 4617,
+    "pid": 20843,
+    "cases": [
+      "foomatic/HP-Color_LaserJet_1500.xml"
+    ],
+    "want": "unmatched"
+  },
+  {
+    "brand": "HP",
+    "model": "HEWLETT-PACKARD DESKJET 1000C",
+    "model_key": "deskjet 1000c",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:HEWLETT-PACKARD;MDL:DESKJET 1000C;CMD:SCP,VLINK;",
+    "vid": 4617,
+    "pid": 20849,
+    "cases": [
+      "foomatic/HP-DeskJet_1000C.xml"
+    ],
+    "want": "unmatched"
+  },
+  {
+    "brand": "HP",
+    "model": "Hewlett-Packard hp LaserJet 1000",
+    "model_key": "laserjet 1000",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:Hewlett-Packard;MDL:hp LaserJet 1000;CMD:ZJS;",
+    "vid": 4617,
+    "pid": 20853,
+    "cases": [
+      "foomatic/HP-LaserJet_1000.xml"
+    ],
+    "want": "unmatched"
+  },
+  {
+    "brand": "HP",
+    "model": "Hewlett-Packard hp LaserJet 1005 series",
+    "model_key": "laserjet 1005 series",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:Hewlett-Packard;MDL:hp LaserJet 1005 series;CMD:ZJS;",
+    "vid": 4617,
+    "pid": 20854,
+    "cases": [
+      "foomatic/HP-LaserJet_1005.xml"
+    ],
+    "want": "unmatched"
+  },
+  {
+    "brand": "HP",
+    "model": "Hewlett-Packard HP LaserJet 1018",
+    "model_key": "laserjet 1018",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:Hewlett-Packard;MDL:HP LaserJet 1018;CMD:ACL;",
+    "vid": 4617,
+    "pid": 20855,
+    "cases": [
+      "foomatic/HP-LaserJet_1018.xml"
+    ],
+    "want": "unmatched"
+  },
+  {
+    "brand": "HP",
+    "model": "Hewlett-Packard HP LaserJet 1020",
+    "model_key": "laserjet 1020",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:Hewlett-Packard;MDL:HP LaserJet 1020;CMD:ACL;",
+    "vid": 4617,
+    "pid": 20856,
+    "cases": [
+      "foomatic/HP-LaserJet_1020.xml"
+    ],
+    "want": "unmatched"
+  },
+  {
+    "brand": "HP",
+    "model": "Hewlett-Packard HP LaserJet 1100",
+    "model_key": "laserjet 1100",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:Hewlett-Packard;MDL:HP LaserJet 1100;CMD:MLC,MFPDTF1,PCL,PJL;",
+    "vid": 4617,
+    "pid": 20860,
+    "cases": [
+      "foomatic/HP-LaserJet_1100A.xml"
+    ],
+    "want": "unmatched"
+  },
+  {
+    "brand": "HP",
+    "model": "Hewlett-Packard HP LaserJet P1005",
+    "model_key": "laserjet p1005",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:Hewlett-Packard;MDL:HP LaserJet P1005;CMD:ACL;",
+    "vid": 4617,
+    "pid": 20869,
+    "cases": [
+      "foomatic/HP-LaserJet_P1005.xml"
+    ],
+    "want": "unmatched"
+  },
+  {
+    "brand": "HP",
+    "model": "Hewlett-Packard HP LaserJet P1006",
+    "model_key": "laserjet p1006",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:Hewlett-Packard;MDL:HP LaserJet P1006;CMD:ACL;",
+    "vid": 4617,
+    "pid": 20870,
+    "cases": [
+      "foomatic/HP-LaserJet_P1006.xml"
+    ],
+    "want": "unmatched"
+  },
+  {
+    "brand": "HP",
+    "model": "Hewlett-Packard HP LaserJet P1007",
+    "model_key": "laserjet p1007",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:Hewlett-Packard;MDL:HP LaserJet P1007;CMD:ACL;",
+    "vid": 4617,
+    "pid": 20871,
+    "cases": [
+      "foomatic/HP-LaserJet_P1007.xml"
+    ],
+    "want": "unmatched"
+  },
+  {
+    "brand": "HP",
+    "model": "Hewlett-Packard HP LaserJet P1008",
+    "model_key": "laserjet p1008",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:Hewlett-Packard;MDL:HP LaserJet P1008;CMD:ACL;",
+    "vid": 4617,
+    "pid": 20872,
+    "cases": [
+      "foomatic/HP-LaserJet_P1008.xml"
+    ],
+    "want": "unmatched"
+  },
+  {
+    "brand": "HP",
+    "model": "Hewlett-Packard HP LaserJet P1505",
+    "model_key": "laserjet p1505",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:Hewlett-Packard;MDL:HP LaserJet P1505;CMD:ACL;",
+    "vid": 4617,
+    "pid": 20873,
+    "cases": [
+      "foomatic/HP-LaserJet_P1505.xml",
+      "foomatic/HP-LaserJet_P1505n.xml"
+    ],
+    "want": "unmatched"
+  },
+  {
+    "brand": "HP",
+    "model": "Hewlett-Packard HP LaserJet Professional P1102w",
+    "model_key": "laserjet professional p1102w",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:Hewlett-Packard;MDL:HP LaserJet Professional P1102w;CMD:ZJS,PJL,ACL,HTTP;",
+    "vid": 4617,
+    "pid": 20879,
+    "cases": [
+      "foomatic/HP-LaserJet_Pro_P1102w.xml"
+    ],
+    "want": "unmatched"
+  },
+  {
+    "brand": "HP",
+    "model": "Hewlett-Packard HP LaserJet Pro P1566",
+    "model_key": "laserjet pro p1566",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:Hewlett-Packard;MDL:HP LaserJet Pro P1566;CMD:ACL;",
+    "vid": 4617,
+    "pid": 20880,
+    "cases": [
+      "foomatic/HP-LaserJet_Pro_P1566.xml"
+    ],
+    "want": "unmatched"
+  },
+  {
+    "brand": "HP",
+    "model": "Hewlett-Packard OfficeJet Series 500",
+    "model_key": "officejet series 500",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:Hewlett-Packard;MDL:OfficeJet Series 500;CMD:MLC,PCL,PML;",
+    "vid": 4617,
+    "pid": 20886,
+    "cases": [
+      "foomatic/HP-OfficeJet_500.xml",
+      "foomatic/HP-OfficeJet_520.xml",
+      "foomatic/HP-OfficeJet_570.xml",
+      "foomatic/HP-OfficeJet_580.xml",
+      "foomatic/HP-OfficeJet_590.xml"
+    ],
+    "want": "unmatched"
+  },
+  {
+    "brand": "HP",
+    "model": "Hewlett-Packard OfficeJet Series 700",
+    "model_key": "officejet series 700",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:Hewlett-Packard;MDL:OfficeJet Series 700;CMD:MLC,PCL,PML;",
+    "vid": 4617,
+    "pid": 20890,
+    "cases": [
+      "foomatic/HP-OfficeJet_700.xml",
+      "foomatic/HP-OfficeJet_710.xml",
+      "foomatic/HP-OfficeJet_720.xml",
+      "foomatic/HP-OfficeJet_725.xml"
+    ],
+    "want": "unmatched"
+  },
+  {
+    "brand": "HP",
+    "model": "Hewlett-Packard officejet 9100 series",
+    "model_key": "officejet 9100 series",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:Hewlett-Packard;MDL:officejet 9100 series;CMD:MLC,PCL,PML,DW-PCL,BIDI-ECP;",
+    "vid": 4617,
+    "pid": 20892,
+    "cases": [
+      "foomatic/HP-OfficeJet_9100.xml"
+    ],
+    "want": "unmatched"
+  },
+  {
+    "brand": "HP",
+    "model": "Hewlett-Packard OfficeJet",
+    "model_key": "officejet",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:Hewlett-Packard;MDL:OfficeJet;CMD:MLC,PCL,PML;",
+    "vid": 4617,
+    "pid": 20770,
+    "cases": [
+      "foomatic/HP-OfficeJet_LX.xml"
+    ],
+    "want": "unmatched"
+  },
+  {
+    "brand": "HP",
+    "model": "hp photosmart 7150",
+    "model_key": "photosmart 7150",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:hp;MDL:photosmart 7150;CMD:MLC,PCL,PML,DW-PCL,DYN,DESKJET;",
+    "vid": 4617,
+    "pid": 20793,
+    "cases": [
+      "foomatic/HP-PhotoSmart_7150.xml"
+    ],
+    "want": "unmatched"
+  },
+  {
+    "brand": "HP",
+    "model": "hp photosmart 7350",
+    "model_key": "photosmart 7350",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:hp;MDL:photosmart 7350;CMD:MLC,PCL,PML,DW-PCL,DYN,DESKJET;",
+    "vid": 4617,
+    "pid": 20796,
+    "cases": [
+      "foomatic/HP-PhotoSmart_7350.xml"
+    ],
+    "want": "unmatched"
+  },
+  {
+    "brand": "Other",
+    "model": "KONICA MINOLTA mc2300DL",
+    "model_key": "mc2300dl",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:KONICA MINOLTA;MDL:mc2300DL;CMD:ZJS,PJL;",
+    "vid": 4617,
+    "pid": 20782,
+    "cases": [
+      "foomatic/KONICA_MINOLTA-magicolor_2300_DL.xml"
+    ],
+    "want": "unmatched"
+  },
+  {
+    "brand": "Other",
+    "model": "KONICA MINOLTA mc2430DL",
+    "model_key": "mc2430dl",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:KONICA MINOLTA;MDL:mc2430DL;CMD:ZJS,PJL,LAVAFLOW;",
+    "vid": 4617,
+    "pid": 20783,
+    "cases": [
+      "foomatic/KONICA_MINOLTA-magicolor_2430_DL.xml"
+    ],
+    "want": "unmatched"
+  },
+  {
+    "brand": "Other",
+    "model": "KONICA MINOLTA mc5430DL",
+    "model_key": "mc5430dl",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:KONICA MINOLTA;MDL:mc5430DL;CMD:ZJS,PJL,LAVAFLOW;",
+    "vid": 4617,
+    "pid": 20784,
+    "cases": [
+      "foomatic/KONICA_MINOLTA-magicolor_5430_DL.xml"
+    ],
+    "want": "unmatched"
+  },
+  {
+    "brand": "Other",
+    "model": "KONICA MINOLTA mc5440DL",
+    "model_key": "mc5440dl",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:KONICA MINOLTA;MDL:mc5440DL;CMD:ZJS,PJL,LAVAFLOW;",
+    "vid": 4617,
+    "pid": 20785,
+    "cases": [
+      "foomatic/KONICA_MINOLTA-magicolor_5440_DL.xml"
+    ],
+    "want": "unmatched"
+  },
+  {
+    "brand": "Other",
+    "model": "MFPrinter Laser Pro LL",
+    "model_key": "laser pro ll",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:MFPrinter;MDL:Laser Pro LL;CMD:AUTOMATIC,PJL,GDI_RL;",
+    "vid": 4617,
+    "pid": 20818,
+    "cases": [
+      "foomatic/Ricoh-Aficio_SP_1000S.xml"
+    ],
+    "want": "unmatched"
+  },
+  {
+    "brand": "Other",
+    "model": "MFPrinter Laser Pro LL2 1",
+    "model_key": "laser pro ll2 1",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:MFPrinter;MDL:Laser Pro LL2 1;CMD:AUTOMATIC,PJL,GDI_RL;",
+    "vid": 4617,
+    "pid": 20819,
+    "cases": [
+      "foomatic/Ricoh-Aficio_SP_1100S.xml"
+    ],
+    "want": "unmatched"
+  },
+  {
+    "brand": "SAMSUNG",
+    "model": "Samsung CLX-3300 Series",
+    "model_key": "clx-3300 series",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:Samsung;MDL:CLX-3300 Series;CMD:SPLC,PCL6,FWV,PIC,EXT;",
+    "vid": 4617,
+    "pid": 20829,
+    "cases": [
+      "foomatic/Samsung-CLX-3300.xml"
+    ],
+    "want": "unmatched"
+  },
+  {
+    "brand": "SAMSUNG",
+    "model": "Samsung ML-1440",
+    "model_key": "ml-1440",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:Samsung;MDL:ML-1440;CMD:GDI;",
+    "vid": 4617,
+    "pid": 20865,
+    "cases": [
+      "foomatic/Samsung-ML-1440.xml"
+    ],
+    "want": "unmatched"
+  },
+  {
+    "brand": "Other",
+    "model": "Sony All-in-One IJP-V100",
+    "model_key": "all-in-one ijp-v100",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:Sony;MDL:All-in-One IJP-V100;CMD:MLC,PCL,PML;",
+    "vid": 4617,
+    "pid": 20849,
+    "cases": [
+      "foomatic/Sony-IJP-V100.xml"
+    ],
+    "want": "unmatched"
+  }
+]

@@ -9,14 +9,21 @@ final class UsbIppFormat {
     final String mime, media;
     final int dpi, width, height;
     final boolean rgb;
+    final boolean alsoPdf;
 
     private UsbIppFormat(String mime, String media, int dpi, int width, int height) {
         this(mime, media, dpi, width, height, false);
     }
     private UsbIppFormat(String mime, String media, int dpi, int width, int height, boolean rgb) {
+        this(mime, media, dpi, width, height, rgb, false);
+    }
+    private UsbIppFormat(String mime, String media, int dpi, int width, int height, boolean rgb, boolean alsoPdf) {
         this.mime = mime; this.media = media; this.dpi = dpi; this.width = width; this.height = height;
         this.rgb = rgb;
+        this.alsoPdf = alsoPdf;
     }
+
+    static UsbIppFormat pdf() { return new UsbIppFormat(PDF, "", 0, 0, 0); }
 
     static UsbIppFormat select(UsbIppMessage.Reply r) {
         Set<String> formats = new HashSet<>();
@@ -24,8 +31,11 @@ final class UsbIppFormat {
         List<String> defaults = r.values("media-default");
         String media = defaults.isEmpty() ? "" : defaults.get(0);
         UsbIppFormat ordinary = ordinaryUrf(r, formats);
+        if (ordinary != null && formats.contains(PDF))
+            return new UsbIppFormat(ordinary.mime, ordinary.media, ordinary.dpi,
+                    ordinary.width, ordinary.height, ordinary.rgb, true);
         if (ordinary != null) return ordinary;
-        if (formats.contains(PDF)) return new UsbIppFormat(PDF,"",0,0,0);
+        if (formats.contains(PDF)) return pdf();
         if (formats.contains(PWG) && r.values("pwg-raster-document-type-supported").contains("sgray_8")) {
             UsbIppFormat f = raster(PWG, media, r.values("pwg-raster-document-resolution-supported"));
             if (f != null) return f;

@@ -1,0 +1,19 @@
+[
+ {
+  "brand": "BROTHER",
+  "model": "Brother HL-5040 series",
+  "model_key": "hl-5040 series",
+  "expected": "PCLXL",
+  "device_id": "MFG:Brother;MDL:HL-5040 series;CMD:PJL,PCL,PCLXL;",
+  "vid": 4617,
+  "pid": 20770,
+  "cases": [
+   "foomatic/Brother-HL-5040.xml"
+  ],
+  "want": "submitted",
+  "catalogue_index": 2,
+  "probe_route": "PCLXL",
+  "probe_media": "a4",
+  "probe_mode": "model-default"
+ }
+]

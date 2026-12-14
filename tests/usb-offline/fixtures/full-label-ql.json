@@ -1,0 +1,53 @@
+[
+  {
+    "brand": "BROTHER",
+    "model": "Brother QL-500",
+    "model_key": "ql-500",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:Brother;MDL:QL-500;CMD:PT-CBP;",
+    "vid": 4617,
+    "pid": 20797,
+    "cases": [
+      "foomatic/Brother-QL-500.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 29,
+    "probe_route": "PTOUCH",
+    "probe_media": "label-ql",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "BROTHER",
+    "model": "Brother QL-550",
+    "model_key": "ql-550",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:Brother;MDL:QL-550;CMD:PT-CBP;",
+    "vid": 4617,
+    "pid": 20798,
+    "cases": [
+      "foomatic/Brother-QL-550.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 30,
+    "probe_route": "PTOUCH",
+    "probe_media": "label-ql",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "BROTHER",
+    "model": "Brother QL-650TD",
+    "model_key": "ql-650td",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:Brother;MDL:QL-650TD;CMD:PT-CBP;",
+    "vid": 4617,
+    "pid": 20799,
+    "cases": [
+      "foomatic/Brother-QL-650TD.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 31,
+    "probe_route": "PTOUCH",
+    "probe_media": "label-ql",
+    "probe_mode": "model-default"
+  }
+]

@@ -1,0 +1,56 @@
+[
+ {
+  "name": "unmatched",
+  "pdf": "fixtures/unmatched.pdf",
+  "fixtures": "fixtures/unmatched.json",
+  "sha256": "8befcad32f315a34d08adf5b7029b341c21bbc1a94f4e64263b55c83c29b1a8f"
+ },
+ {
+  "name": "full-label-narrow",
+  "pdf": "fixtures/full-label-narrow.pdf",
+  "fixtures": "fixtures/full-label-narrow.json",
+  "sha256": "8ee37f54caf22b548cc1e6af9c7d19cba5912bc96c880f5a226c692dd01dded5"
+ },
+ {
+  "name": "full-label-ql",
+  "pdf": "fixtures/full-label-ql.pdf",
+  "fixtures": "fixtures/full-label-ql.json",
+  "sha256": "0e6fadaff036b61ad28a40291070488f1c7c417e348859572dbdde0d754dd538"
+ },
+ {
+  "name": "full-label-standard",
+  "pdf": "fixtures/full-label-standard.pdf",
+  "fixtures": "fixtures/full-label-standard.json",
+  "sha256": "1f4d3782940823ac5cf2daaab72e084a9076798d63c0f8dd90acdfa48816e75d"
+ },
+ {
+  "name": "full-label-wide",
+  "pdf": "fixtures/full-label-wide.pdf",
+  "fixtures": "fixtures/full-label-wide.json",
+  "sha256": "05e47e3cfc06a6261a3457be49976785fee66933abdf2ad8635ebcf99c2c2a67"
+ },
+ {
+  "name": "full-letter",
+  "pdf": "fixtures/full-letter.pdf",
+  "fixtures": "fixtures/full-letter.json",
+  "sha256": "545133806185cb8654369fbe690f291378e90a9aa3ca6ffde807027058a0a4d2"
+ },
+ {
+  "name": "full-photo-4x6",
+  "pdf": "fixtures/full-photo-4x6.pdf",
+  "fixtures": "fixtures/full-photo-4x6.json",
+  "sha256": "3992481bd8d5ff8fcb4c2cba74bc70c4f630004642c261c5945efd575bffe63d"
+ },
+ {
+  "name": "full-photo-small",
+  "pdf": "fixtures/full-photo-small.pdf",
+  "fixtures": "fixtures/full-photo-small.json",
+  "sha256": "4e89dc1a13367a95b2ecf25638e4c374d90eef8e8223f34be0f25d1269970c0b"
+ },
+ {
+  "name": "full-a4",
+  "pdf": "fixtures/full-a4.pdf",
+  "fixtures": "fixtures/full-a4.json",
+  "sha256": "180f200d4d5caa7538c2d3ec13da5cbb68108a79f1b08b7e3aba9bb8d736cff2"
+ }
+]

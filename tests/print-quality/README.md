@@ -1,6 +1,6 @@
 # 安卓 USB PDF 打印内容自测
 
-本套用例检查应用写入模拟 USB 的实际 PCL 5 字节。准备 Android 离线回放环境、GhostPCL 10.08.0 和带 NumPy、Pillow、PyMuPDF 的 Python 3.12。
+本套用例检查应用写入模拟 USB 的实际 PCL 5 和 PCL XL 字节。准备 Android 离线回放环境、GhostPCL 10.08.0 和带 NumPy、Pillow、PyMuPDF 的 Python 3.12。
 
 ## 输入与用法
 
@@ -21,6 +21,8 @@ python -B .\compare_replays.py C:\qa\replay --ghost C:\tools\gpcl6win64.exe --ou
 python -B .\check_quality.py .\quality-a4.pdf C:\qa\output.prn --ghost C:\tools\gpcl6win64.exe --output C:\qa\a4.json
 ```
 
+验证 PCL XL 浅灰线修复时，选择 Brother HL-5040 的 PCL XL 路线，传送 `quality-mixed.pdf`，把捕获的作业与该 PDF 一起交给 `check_quality.py`。两页均检查浅灰网格、坐标轴、细线、小字和留白。
+
 ## 检查项目
 
 | 对象 | 判定 |
@@ -33,3 +35,17 @@ python -B .\check_quality.py .\quality-a4.pdf C:\qa\output.prn --ghost C:\tools\
 | 灰阶和背景 | 对 10 级灰阶量测墨点密度，32 到 232 各级可区分，白色色块与空白区零墨点 |
 
 测试输出记录原始测量值。小字指标适合检测消失的笔画和被堵住的字腔。纸面验收需接实体机检查墨粉、打印机固件处理、读字和网格可见性。
+
+## 同时检查旋转、裁切和批注
+
+在本目录运行 `python -B check_pdf_marks.py make marks.pdf`。四张 A4 页面都带有偏移的裁切框，旋转角依次为 0°、90°、180°、270°。每页有一个正文黑块、一个可打印批注、一个未勾选打印的批注和一个设为隐藏的可打印批注。
+
+1. 分别通过 M329 PCL、通用 PCL、彩色和灰度 PostScript 打印这份 PDF。记录 Android 版本和实际使用的路线。
+2. 用 GhostPCL 或 Ghostscript 把每份捕获的作业解码成四张 300 dpi 的整页 PNG，保留纸边，不做二次缩放。
+3. 按页序传入解码图。M329 使用以下命令，通用 PCL 把 `m329` 换成 `generic`，两种 PostScript 都用 `ps`。
+
+```powershell
+python -B check_pdf_marks.py check m329 page-01.png page-02.png page-03.png page-04.png
+```
+
+脚本按页面角度和路线计算四个采样位置。正文和可打印批注的中心黑点占比均须达到 99%，另外两处须为零。任一页失败返回非零退出码。此用例检查位置和显示条件，不能代替批注文字、色彩或纸面质量检查。

@@ -1,0 +1,106 @@
+[
+ {
+  "name": "details-urf",
+  "fixtures": "fixtures/details-urf.json",
+  "pdf": "A4-detail.pdf",
+  "expected": "fa658d3d8063409b937d5c2fd7d8c447914ff59c23b5e01d0e86534e7ad01853",
+  "runner": "runner/ipp/replay.py",
+  "sha256": "1a27b212110e4d41d4fd38cf9ee5b83652630514f5b97f5e6a8a78c84e4eec63"
+ },
+ {
+  "name": "details-pcl",
+  "fixtures": "fixtures/details-pcl.json",
+  "pdf": "A4-detail.pdf",
+  "expected": "da7640073cae86b8e439e955d82147cade9b352f99401120f96627303e0e7f66",
+  "sha256": "1a27b212110e4d41d4fd38cf9ee5b83652630514f5b97f5e6a8a78c84e4eec63"
+ },
+ {
+  "name": "details-color",
+  "fixtures": "fixtures/details-color.json",
+  "pdf": "A4-detail.pdf",
+  "expected": "a34e3a6dfb093bf4a9604e2e64497e1ae5bdcd805dc6d29e05a88735b1cafd0a",
+  "sha256": "1a27b212110e4d41d4fd38cf9ee5b83652630514f5b97f5e6a8a78c84e4eec63"
+ },
+ {
+  "name": "pcl-a4",
+  "fixtures": "fixtures/pcl-a4.json",
+  "pdf": "../print-quality/quality-a4.pdf",
+  "sha256": "edf4ba53acc8a761c7ab4ba89d473392de0a303d62c41510cb817d06812242aa"
+ },
+ {
+  "name": "ps-a4",
+  "fixtures": "fixtures/ps-a4.json",
+  "pdf": "../print-quality/ps-color-a4.pdf",
+  "sha256": "0ed37d90abd383fef4869be4beb73ad2e2a87c3c0b06053daa91dc7eada6ca32"
+ },
+ {
+  "name": "usb-failure-retry",
+  "fixtures": "fixtures/usb-failure-retry.json",
+  "pdf": "../print-quality/quality-a4.pdf",
+  "sha256": "edf4ba53acc8a761c7ab4ba89d473392de0a303d62c41510cb817d06812242aa"
+ },
+ {
+  "name": "pcl-letter",
+  "fixtures": "fixtures/pcl-letter.json",
+  "pdf": "../print-quality/quality-letter.pdf",
+  "sha256": "bd92157246f8b40c4f8a0d85ac21d59e82d2691fa8cca6d864e20ff3925e2192"
+ },
+ {
+  "name": "ps-letter",
+  "fixtures": "fixtures/ps-letter.json",
+  "pdf": "../print-quality/ps-color-letter.pdf",
+  "sha256": "e1a96f28e931f7a0a2c6bdb9e8d6018d1ff473bb526b97798f001cd2e40cbc48"
+ },
+ {
+  "name": "pcl-mixed",
+  "fixtures": "fixtures/pcl-mixed.json",
+  "pdf": "../print-quality/quality-mixed.pdf",
+  "sha256": "894783cfcda5f3c156b6f9aa149023eb96ba03d6be29050def925887b2d9e34a"
+ },
+ {
+  "name": "ps-mixed",
+  "fixtures": "fixtures/ps-mixed.json",
+  "pdf": "../print-quality/ps-color-mixed.pdf",
+  "sha256": "7e03b7e0ee607c436f25b3a1812a50f8c59783ee76ce8c3088fc4da64fd53c08"
+ },
+ {
+  "name": "brother-xl-mixed",
+  "fixtures": "fixtures/brother-xl-mixed.json",
+  "pdf": "../print-quality/quality-mixed.pdf",
+  "sha256": "894783cfcda5f3c156b6f9aa149023eb96ba03d6be29050def925887b2d9e34a"
+ },
+ {
+  "name": "usb-native-pdf",
+  "fixtures": "fixtures/usb-native-pdf.json",
+  "pdf": "../print-quality/quality-mixed.pdf",
+  "sha256": "894783cfcda5f3c156b6f9aa149023eb96ba03d6be29050def925887b2d9e34a"
+ },
+ {
+  "name": "ipp-pdf",
+  "fixtures": "fixtures/ipp-pdf.json",
+  "pdf": "../print-quality/quality-mixed.pdf",
+  "runner": "runner/ipp/replay.py",
+  "sha256": "894783cfcda5f3c156b6f9aa149023eb96ba03d6be29050def925887b2d9e34a"
+ },
+ {
+  "name": "ipp-pwg",
+  "fixtures": "fixtures/ipp-pwg.json",
+  "pdf": "../print-quality/quality-a4.pdf",
+  "runner": "runner/ipp/replay.py",
+  "sha256": "edf4ba53acc8a761c7ab4ba89d473392de0a303d62c41510cb817d06812242aa"
+ },
+ {
+  "name": "ipp-jpeg",
+  "fixtures": "fixtures/ipp-jpeg.json",
+  "pdf": "../print-quality/ps-color-a4.pdf",
+  "runner": "runner/ipp/replay.py",
+  "sha256": "0ed37d90abd383fef4869be4beb73ad2e2a87c3c0b06053daa91dc7eada6ca32"
+ },
+ {
+  "name": "ipp-urf-rgb",
+  "fixtures": "fixtures/ipp-urf-rgb.json",
+  "pdf": "../print-quality/ps-color-a4.pdf",
+  "runner": "runner/ipp/replay.py",
+  "sha256": "0ed37d90abd383fef4869be4beb73ad2e2a87c3c0b06053daa91dc7eada6ca32"
+ }
+]

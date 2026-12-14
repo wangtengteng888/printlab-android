@@ -1,4 +1,7 @@
 dist/
+dist-extended/
+node_modules/
+*.prn
 build/
 *.apk
 *.jar

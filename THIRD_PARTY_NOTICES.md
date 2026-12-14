@@ -2,6 +2,10 @@
 
 项目根目录的 MIT 许可适用于打印工坊自有代码。第三方组件及参考资料适用各自的条款。
 
+## PDFBox-Android
+
+USB 打印预览使用 PDFBox-Android 2.0.27.0 读取 PDF 结构、合并可打印批注，并处理旧版 Android 的页面坐标。构建从 Maven Central 获取该组件，将其 Java 类和资源打入 APK。许可与声明随包存放在 `assets/third-party/pdfbox-android/`。[上游源码](https://github.com/TomRoush/PdfBox-Android/tree/v2.0.27.0) · [许可](third-party/pdfbox-android/LICENSE.txt) · [声明](third-party/pdfbox-android/NOTICE.txt)
+
 ## 随 APK 构建的 Eclipse Jakarta Mail for Android 组件
 
 应用使用 Maven Central 上的 `com.sun.mail:android-mail:1.6.7` 和 `com.sun.mail:android-activation:1.6.7`。构建保留下列组件随附的版权、许可证与声明，并在对应的 `assets/third-party/` 子目录提供源码入口。源码可按 [Eclipse Public License 2.0](https://www.eclipse.org/legal/epl-2.0/) 取得。

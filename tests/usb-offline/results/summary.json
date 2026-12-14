@@ -1,0 +1,66 @@
+{
+  "version": "0.9.35-rc1",
+  "code": 73,
+  "apk_sha256": "565f0c99eb2e173eb61c5763e425d31ecefe53a7d33402f529190820bc047c85",
+  "apk_bytes": 2515284,
+  "catalogue": {
+    "counts": {
+      "unmatched": 42,
+      "submitted": 3101
+    },
+    "models": 2289,
+    "submitted_models": 2247,
+    "distinct_jobs": 68,
+    "distinct_routes": 18
+  },
+  "regression": {
+    "counts": {
+      "submitted": 22,
+      "expected_usb_failure": 1,
+      "unmatched": 1
+    }
+  },
+  "paper_tests": {
+    "M329": "pending",
+    "111nw": "pending",
+    "M153-M154": "pending"
+  },
+  "geometry": {
+    "checked": 1200,
+    "points": 600000,
+    "bounded": 0,
+    "mismatch": 0
+  },
+  "stroke": {
+    "checked": 673,
+    "points": 336500,
+    "guarded": 200,
+    "fallback": 127,
+    "mismatch": 0
+  },
+  "api34": {
+    "previous_version": "0.9.34-lab",
+    "identical_jobs": 24,
+    "metrics": {
+      "mean_median_delta": 12.575,
+      "max_median_delta": 29,
+      "p99_above20": 0
+    }
+  },
+  "supplementary": {
+    "groups": 43,
+    "checks": {
+      "submitted": 108,
+      "ipp_payloads": 14,
+      "pdf_identical": 7,
+      "same_payload": 108,
+      "cancel": 8,
+      "picker_output_matches": 6,
+      "pdf_reject": 2,
+      "control_checks": 4,
+      "expected_usb_failure": 1,
+      "unmatched": 1,
+      "marked": 68
+    }
+  }
+}

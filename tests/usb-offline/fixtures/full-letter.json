@@ -1,0 +1,478 @@
+[
+  {
+    "brand": "EPSON",
+    "model": "EPSON L362 Series",
+    "model_key": "l362 series",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:EPSON;MDL:L362 Series;CMD:ESCPL2,BDC,D4,D4PX,ESCPR2;",
+    "vid": 4617,
+    "pid": 20895,
+    "cases": [
+      "foomatic/Epson-L362_Series.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 127,
+    "probe_route": "ESCPR",
+    "probe_media": "letter",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "EPSON",
+    "model": "EPSON L365 Series",
+    "model_key": "l365 series",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:EPSON;MDL:L365 Series;CMD:ESCPL2,BDC,D4,D4PX,ESCPR2;",
+    "vid": 4617,
+    "pid": 20896,
+    "cases": [
+      "foomatic/Epson-L365_Series.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 128,
+    "probe_route": "ESCPR",
+    "probe_media": "letter",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "EPSON",
+    "model": "EPSON L366 Series",
+    "model_key": "l366 series",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:EPSON;MDL:L366 Series;CMD:ESCPL2,BDC,D4,D4PX,ESCPR2;",
+    "vid": 4617,
+    "pid": 20897,
+    "cases": [
+      "foomatic/Epson-L366_Series.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 129,
+    "probe_route": "ESCPR",
+    "probe_media": "letter",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "EPSON",
+    "model": "EPSON L456 Series",
+    "model_key": "l456 series",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:EPSON;MDL:L456 Series;CMD:ESCPL2,BDC,D4,D4PX,ESCPR2;",
+    "vid": 4617,
+    "pid": 20769,
+    "cases": [
+      "foomatic/Epson-L456_Series.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 131,
+    "probe_route": "ESCPR",
+    "probe_media": "letter",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "EPSON",
+    "model": "Epson ME 10",
+    "model_key": "me 10",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:EPSON;MDL:Epson ME 10;CMD:ESCPL2,BDC,D4,D4PX,ESCPR2;",
+    "vid": 4617,
+    "pid": 20786,
+    "cases": [
+      "foomatic/Epson-ME_10_Series.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 148,
+    "probe_route": "ESCPR",
+    "probe_media": "letter",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "EPSON",
+    "model": "Epson ME 32",
+    "model_key": "me 32",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:EPSON;MDL:Epson ME 32;CMD:ESCPL2,BDC,D4,D4PX,ESCPR2;",
+    "vid": 4617,
+    "pid": 20789,
+    "cases": [
+      "foomatic/Epson-ME_32_Series.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 151,
+    "probe_route": "ESCPR",
+    "probe_media": "letter",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "EPSON",
+    "model": "Epson ME 330",
+    "model_key": "me 330",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:EPSON;MDL:Epson ME 330;CMD:ESCPL2,BDC,D4,D4PX,ESCPR2;",
+    "vid": 4617,
+    "pid": 20790,
+    "cases": [
+      "foomatic/Epson-ME_330_Series.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 152,
+    "probe_route": "ESCPR",
+    "probe_media": "letter",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "EPSON",
+    "model": "Epson ME 33",
+    "model_key": "me 33",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:EPSON;MDL:Epson ME 33;CMD:ESCPL2,BDC,D4,D4PX,ESCPR2;",
+    "vid": 4617,
+    "pid": 20791,
+    "cases": [
+      "foomatic/Epson-ME_33_Series.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 153,
+    "probe_route": "ESCPR",
+    "probe_media": "letter",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "EPSON",
+    "model": "Epson Stylus N10 N11",
+    "model_key": "stylus n10 n11",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:EPSON;MDL:Epson Stylus N10 N11;CMD:ESCPL2,BDC,D4,D4PX,ESCPR2;",
+    "vid": 4617,
+    "pid": 20807,
+    "cases": [
+      "foomatic/Epson-N10_N11_Series.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 169,
+    "probe_route": "ESCPR",
+    "probe_media": "letter",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "EPSON",
+    "model": "Epson Stylus NX420",
+    "model_key": "stylus nx420",
+    "expected": "ESCPR",
+    "device_id": "MFG:EPSON;MDL:Epson Stylus NX420;CMD:ESCPL2,BDC,D4,D4PX,ESCPR2;",
+    "vid": 4617,
+    "pid": 20814,
+    "cases": [
+      "foomatic/Epson-NX420_Series.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 176,
+    "probe_route": "ESCPR",
+    "probe_media": "letter",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "EPSON",
+    "model": "EPSON PX-045A Series",
+    "model_key": "px-045a series",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:EPSON;MDL:PX-045A Series;CMD:ESCPL2,BDC,D4,D4PX,ESCPR2;",
+    "vid": 4617,
+    "pid": 20837,
+    "cases": [
+      "foomatic/Epson-PX-045A_Series.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 199,
+    "probe_route": "ESCPR",
+    "probe_media": "letter",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "EPSON",
+    "model": "EPSON PX-402A",
+    "model_key": "px-402a",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:EPSON;MDL:PX-402A;CMD:ESCPL2,BDC,D4,D4PX,ESCPR2;",
+    "vid": 4617,
+    "pid": 20893,
+    "cases": [
+      "foomatic/Epson-PX_402A.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 255,
+    "probe_route": "ESCPR",
+    "probe_media": "letter",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "EPSON",
+    "model": "EPSON Stylus CX3800",
+    "model_key": "stylus cx3800",
+    "expected": "ESCPR",
+    "device_id": "MFG:EPSON;MDL:Stylus CX3800;CMD:ESCPL2,BDC,D4,D4PX,ESCPR2;",
+    "vid": 4617,
+    "pid": 20811,
+    "cases": [
+      "foomatic/Epson-Stylus_CX3800.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 303,
+    "probe_route": "ESCPR",
+    "probe_media": "letter",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "EPSON",
+    "model": "EPSON Stylus CX4200",
+    "model_key": "stylus cx4200",
+    "expected": "ESCPR",
+    "device_id": "MFG:EPSON;MDL:Stylus CX4200;CMD:ESCPL2,BDC,D4,D4PX,ESCPR2;",
+    "vid": 4617,
+    "pid": 20813,
+    "cases": [
+      "foomatic/Epson-Stylus_CX4200.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 305,
+    "probe_route": "ESCPR",
+    "probe_media": "letter",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "EPSON",
+    "model": "EPSON Stylus CX4800",
+    "model_key": "stylus cx4800",
+    "expected": "ESCPR",
+    "device_id": "MFG:EPSON;MDL:Stylus CX4800;CMD:ESCPL2,BDC,D4,D4PX,ESCPR2;",
+    "vid": 4617,
+    "pid": 20814,
+    "cases": [
+      "foomatic/Epson-Stylus_CX4800.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 306,
+    "probe_route": "ESCPR",
+    "probe_media": "letter",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "EPSON",
+    "model": "EPSON Stylus CX5000",
+    "model_key": "stylus cx5000",
+    "expected": "ESCPR",
+    "device_id": "MFG:EPSON;MDL:Stylus CX5000;CMD:ESCPL2,BDC,D4,D4PX,ESCPR2;",
+    "vid": 4617,
+    "pid": 20816,
+    "cases": [
+      "foomatic/Epson-Stylus_CX5000.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 308,
+    "probe_route": "ESCPR",
+    "probe_media": "letter",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "EPSON",
+    "model": "EPSON Stylus CX6000",
+    "model_key": "stylus cx6000",
+    "expected": "ESCPR",
+    "device_id": "MFG:EPSON;MDL:Stylus CX6000;CMD:ESCPL2,BDC,D4,D4PX,ESCPR2;",
+    "vid": 4617,
+    "pid": 20818,
+    "cases": [
+      "foomatic/Epson-Stylus_CX6000.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 310,
+    "probe_route": "ESCPR",
+    "probe_media": "letter",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "EPSON",
+    "model": "EPSON Stylus CX7400",
+    "model_key": "stylus cx7400",
+    "expected": "ESCPR",
+    "device_id": "MFG:EPSON;MDL:Stylus CX7400;CMD:ESCPL2,BDC,D4,D4PX,ESCPR2;",
+    "vid": 4617,
+    "pid": 20820,
+    "cases": [
+      "foomatic/Epson-Stylus_CX7400.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 312,
+    "probe_route": "ESCPR",
+    "probe_media": "letter",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "EPSON",
+    "model": "EPSON Stylus CX7700",
+    "model_key": "stylus cx7700",
+    "expected": "ESCPR",
+    "device_id": "MFG:EPSON;MDL:Stylus CX7700;CMD:ESCPL2,BDC,D4,D4PX,ESCPR2;",
+    "vid": 4617,
+    "pid": 20821,
+    "cases": [
+      "foomatic/Epson-Stylus_CX7700.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 313,
+    "probe_route": "ESCPR",
+    "probe_media": "letter",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "EPSON",
+    "model": "EPSON Stylus CX7800",
+    "model_key": "stylus cx7800",
+    "expected": "ESCPR",
+    "device_id": "MFG:EPSON;MDL:Stylus CX7800;CMD:ESCPL2,BDC,D4,D4PX,ESCPR2;",
+    "vid": 4617,
+    "pid": 20822,
+    "cases": [
+      "foomatic/Epson-Stylus_CX7800.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 314,
+    "probe_route": "ESCPR",
+    "probe_media": "letter",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "EPSON",
+    "model": "Epson Stylus NX110",
+    "model_key": "stylus nx110",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:EPSON;MDL:Epson Stylus NX110;CMD:ESCPL2,BDC,D4,D4PX,ESCPR2;",
+    "vid": 4617,
+    "pid": 20835,
+    "cases": [
+      "foomatic/Epson-Stylus_NX110.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 327,
+    "probe_route": "ESCPR",
+    "probe_media": "letter",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "EPSON",
+    "model": "EPSON Stylus NX200",
+    "model_key": "stylus nx200",
+    "expected": "ESCPR",
+    "device_id": "MFG:EPSON;MDL:Stylus NX200;CMD:ESCPL2,BDC,D4,D4PX,ESCPR2;",
+    "vid": 4617,
+    "pid": 20837,
+    "cases": [
+      "foomatic/Epson-Stylus_NX200.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 329,
+    "probe_route": "ESCPR",
+    "probe_media": "letter",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "EPSON",
+    "model": "EPSON Stylus NX210",
+    "model_key": "stylus nx210",
+    "expected": "ESCPR",
+    "device_id": "MFG:EPSON;MDL:Stylus NX210;CMD:ESCPL2,BDC,D4,D4PX,ESCPR2;",
+    "vid": 4617,
+    "pid": 20838,
+    "cases": [
+      "foomatic/Epson-Stylus_NX210.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 330,
+    "probe_route": "ESCPR",
+    "probe_media": "letter",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "EPSON",
+    "model": "EPSON Stylus Photo R340",
+    "model_key": "stylus photo r340",
+    "expected": "ESCPR",
+    "device_id": "MFG:EPSON;MDL:Stylus Photo R340;CMD:ESCPL2,BDC,D4,D4PX,ESCPR2;",
+    "vid": 4617,
+    "pid": 20873,
+    "cases": [
+      "foomatic/Epson-Stylus_Photo_R340.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 365,
+    "probe_route": "ESCPR",
+    "probe_media": "letter",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "EPSON",
+    "model": "EPSON Stylus Photo R380",
+    "model_key": "stylus photo r380",
+    "expected": "ESCPR",
+    "device_id": "MFG:EPSON;MDL:Stylus Photo R380;CMD:ESCPL2,BDC,D4,D4PX,ESCPR2;",
+    "vid": 4617,
+    "pid": 20876,
+    "cases": [
+      "foomatic/Epson-Stylus_Photo_R380.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 368,
+    "probe_route": "ESCPR",
+    "probe_media": "letter",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "EPSON",
+    "model": "Epson Stylus T27",
+    "model_key": "stylus t27",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:EPSON;MDL:Epson Stylus T27;CMD:ESCPL2,BDC,D4,D4PX,ESCPR2;",
+    "vid": 4617,
+    "pid": 20780,
+    "cases": [
+      "foomatic/Epson-Stylus_T27.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 402,
+    "probe_route": "ESCPR",
+    "probe_media": "letter",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "EPSON",
+    "model": "EPSON T12 T22 N11",
+    "model_key": "t12 t22 n11",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:EPSON;MDL:T12 T22 N11;CMD:ESCPL2,BDC,D4,D4PX,ESCPR2;",
+    "vid": 4617,
+    "pid": 20793,
+    "cases": [
+      "foomatic/Epson-T12_T22_N11_Series.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 415,
+    "probe_route": "ESCPR",
+    "probe_media": "letter",
+    "probe_mode": "model-default"
+  },
+  {
+    "brand": "EPSON",
+    "model": "EPSON XP-100 Series",
+    "model_key": "xp-100 series",
+    "expected": "UNKNOWN",
+    "device_id": "MFG:EPSON;MDL:XP-100 Series;CMD:ESCPL2,BDC,D4,D4PX,ESCPR2;",
+    "vid": 4617,
+    "pid": 20781,
+    "cases": [
+      "foomatic/Epson-XP-100_Series.xml"
+    ],
+    "want": "submitted",
+    "catalogue_index": 533,
+    "probe_route": "ESCPR",
+    "probe_media": "letter",
+    "probe_mode": "model-default"
+  }
+]

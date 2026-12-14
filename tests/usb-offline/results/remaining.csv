@@ -1,0 +1,43 @@
+brand,current_model,blocking_condition,next_check
+BROTHER,Brother DCP-7030,protocol_or_transport_evidence_pending,按型号取得独立参考作业并核对 USB 握手、指令与解码
+BROTHER,Brother DCP-7065DN,protocol_or_transport_evidence_pending,按型号取得独立参考作业并核对 USB 握手、指令与解码
+BROTHER,Brother HL-2030 series,protocol_or_transport_evidence_pending,按型号取得独立参考作业并核对 USB 握手、指令与解码
+CANON,Canon i450,protocol_or_transport_evidence_pending,按型号取得独立参考作业并核对 USB 握手、指令与解码
+Other,Dell Color Laser 3010cn,protocol_or_transport_evidence_pending,按型号取得独立参考作业并核对 USB 握手、指令与解码
+EPSON,EPSON K100,protocol_or_transport_evidence_pending,按型号取得独立参考作业并核对 USB 握手、指令与解码
+EPSON,Epson ME 340,protocol_or_transport_evidence_pending,按型号取得独立参考作业并核对 USB 握手、指令与解码
+EPSON,Epson Stylus NX130,protocol_or_transport_evidence_pending,按型号取得独立参考作业并核对 USB 握手、指令与解码
+EPSON,EPSON PX-403A,protocol_or_transport_evidence_pending,按型号取得独立参考作业并核对 USB 握手、指令与解码
+EPSON,EPSON PX-K100,protocol_or_transport_evidence_pending,按型号取得独立参考作业并核对 USB 握手、指令与解码
+EPSON,EPSON Stylus COLOR 480SXU,protocol_or_transport_evidence_pending,按型号取得独立参考作业并核对 USB 握手、指令与解码
+EPSON,EPSON WorkForce T42WD,protocol_or_transport_evidence_pending,按型号取得独立参考作业并核对 USB 握手、指令与解码
+EPSON,Epson WF 7012,missing_model_identity,补齐真实设备标识并交叉验证同系列差异
+HP,Hewlett-Packard HP Color_LaserJet_1500,missing_model_identity,补齐真实设备标识并交叉验证同系列差异
+HP,HEWLETT-PACKARD DESKJET 1000C,protocol_or_transport_evidence_pending,按型号取得独立参考作业并核对 USB 握手、指令与解码
+HP,Hewlett-Packard hp LaserJet 1000,firmware_required,核验冷启动固件、分发依据和设备应答
+HP,Hewlett-Packard hp LaserJet 1005 series,firmware_required,核验冷启动固件、分发依据和设备应答
+HP,Hewlett-Packard HP LaserJet 1018,firmware_required,核验冷启动固件、分发依据和设备应答
+HP,Hewlett-Packard HP LaserJet 1020,firmware_required,核验冷启动固件、分发依据和设备应答
+HP,Hewlett-Packard HP LaserJet 1100,protocol_or_transport_evidence_pending,按型号取得独立参考作业并核对 USB 握手、指令与解码
+HP,Hewlett-Packard HP LaserJet P1005,firmware_required,核验冷启动固件、分发依据和设备应答
+HP,Hewlett-Packard HP LaserJet P1006,firmware_required,核验冷启动固件、分发依据和设备应答
+HP,Hewlett-Packard HP LaserJet P1007,firmware_required,核验冷启动固件、分发依据和设备应答
+HP,Hewlett-Packard HP LaserJet P1008,firmware_required,核验冷启动固件、分发依据和设备应答
+HP,Hewlett-Packard HP LaserJet P1505,firmware_required,核验冷启动固件、分发依据和设备应答
+HP,Hewlett-Packard HP LaserJet Professional P1102w,cold_start_unconfirmed,验证断电后首次连接时能否直接接收作业
+HP,Hewlett-Packard HP LaserJet Pro P1566,firmware_required,核验冷启动固件、分发依据和设备应答
+HP,Hewlett-Packard OfficeJet Series 500,protocol_or_transport_evidence_pending,按型号取得独立参考作业并核对 USB 握手、指令与解码
+HP,Hewlett-Packard OfficeJet Series 700,protocol_or_transport_evidence_pending,按型号取得独立参考作业并核对 USB 握手、指令与解码
+HP,Hewlett-Packard officejet 9100 series,protocol_or_transport_evidence_pending,按型号取得独立参考作业并核对 USB 握手、指令与解码
+HP,Hewlett-Packard OfficeJet,protocol_or_transport_evidence_pending,按型号取得独立参考作业并核对 USB 握手、指令与解码
+HP,hp photosmart 7150,protocol_or_transport_evidence_pending,按型号取得独立参考作业并核对 USB 握手、指令与解码
+HP,hp photosmart 7350,protocol_or_transport_evidence_pending,按型号取得独立参考作业并核对 USB 握手、指令与解码
+Other,KONICA MINOLTA mc2300DL,protocol_or_transport_evidence_pending,按型号取得独立参考作业并核对 USB 握手、指令与解码
+Other,KONICA MINOLTA mc2430DL,protocol_or_transport_evidence_pending,按型号取得独立参考作业并核对 USB 握手、指令与解码
+Other,KONICA MINOLTA mc5430DL,protocol_or_transport_evidence_pending,按型号取得独立参考作业并核对 USB 握手、指令与解码
+Other,KONICA MINOLTA mc5440DL,protocol_or_transport_evidence_pending,按型号取得独立参考作业并核对 USB 握手、指令与解码
+Other,MFPrinter Laser Pro LL,protocol_or_transport_evidence_pending,按型号取得独立参考作业并核对 USB 握手、指令与解码
+Other,MFPrinter Laser Pro LL2 1,protocol_or_transport_evidence_pending,按型号取得独立参考作业并核对 USB 握手、指令与解码
+SAMSUNG,Samsung CLX-3300 Series,protocol_or_transport_evidence_pending,按型号取得独立参考作业并核对 USB 握手、指令与解码
+SAMSUNG,Samsung ML-1440,protocol_or_transport_evidence_pending,按型号取得独立参考作业并核对 USB 握手、指令与解码
+Other,Sony All-in-One IJP-V100,protocol_or_transport_evidence_pending,按型号取得独立参考作业并核对 USB 握手、指令与解码

@@ -8,14 +8,7 @@ import java.nio.charset.*;
 
 final class DocumentReader {
     static File cache(Context context,Uri uri,String suffix) throws IOException {
-        File f=File.createTempFile("document-",suffix,context.getCacheDir());
-        boolean finished=false;
-        try (InputStream in=context.getContentResolver().openInputStream(uri); OutputStream out=new FileOutputStream(f)) {
-            if (in==null) throw new IOException("文档提供方没有返回数据。");
-            byte[] buf=new byte[65536]; int n;
-            while ((n=in.read(buf))!=-1) out.write(buf,0,n);
-            finished=true; return f;
-        } finally { if (!finished) f.delete(); }
+        return DocumentCache.copy(context,uri,suffix);
     }
     static byte[] bytes(InputStream in,int limit) throws IOException {
         if (in==null) throw new IOException("文档提供方没有返回数据。");
